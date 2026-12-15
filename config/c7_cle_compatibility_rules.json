@@ -1,0 +1,10 @@
+{
+  "schema": "c7_cle_projected_compatibility_v1",
+  "reference": "config/english_c7_to_projected_cle_pos.json",
+  "note": "Compatibility is broad-category projection only; detailed CLAWS C7 and CLE tags are not identical.",
+  "rules": {
+    "NOUN": "COMPATIBLE", "PROPN": "COMPATIBLE", "VERB": "COMPATIBLE", "AUX": "COMPATIBLE",
+    "ADJ": "COMPATIBLE", "ADV": "COMPATIBLE", "PRON": "COMPATIBLE", "ADP": "COMPATIBLE",
+    "CONJ": "COMPATIBLE", "PART": "COMPATIBLE", "DET": "REVIEW_REQUIRED", "NUM": "REVIEW_REQUIRED", "OTHER": "REVIEW_REQUIRED"
+  }
+}

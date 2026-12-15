@@ -1,0 +1,11 @@
+{
+  "schema": "phase54_unified_pos_evidence_v1",
+  "phase53_audit_path": "data/experiments/phase53_curated_unlt_lexicon_pos_audit.tsv",
+  "phase52_audit_path": "data/experiments/phase52_hmm_pos_audit.tsv",
+  "audit_output_path": "data/experiments/phase54_unified_pos_evidence_audit.tsv",
+  "review_queue_path": "data/experiments/phase54_unified_pos_evidence_review_queue.tsv",
+  "documentation_site_path": "outputs/phase_documentation/phase_05_4.html",
+  "identity_key": ["document_id", "token_id"],
+  "phase52_fallback_only_when_phase53_status": "CURATED_UNLT_LEXICON_NOT_FOUND",
+  "never_run_models_or_taggers": true
+}

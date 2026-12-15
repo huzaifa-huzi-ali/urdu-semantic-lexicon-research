@@ -1,0 +1,3586 @@
+{
+  "phase": "6",
+  "retrieved_at_utc": "2026-10-14T21:41:44Z",
+  "api": "https://api.tatoeba.org/v1/sentences",
+  "policy": "Official Tatoeba API only; only matching API records cached; no full corpus.",
+  "english_pos_tagger": "NLTK 3.10 averaged_perceptron_tagger_eng / Penn Treebank",
+  "nllb_error": "",
+  "hmm_error": "",
+  "candidate_searches": [
+    {
+      "document_id": "0000007",
+      "token_id": "240",
+      "english_lemma": "standards",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=standards&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "260",
+      "english_lemma": "Jain",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Jain&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "020",
+      "english_lemma": "will",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=will&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 44,
+        "retrieved": 30
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": [
+        {
+          "sentence_id": 408911,
+          "target_count": 0,
+          "target_pos": "",
+          "target_broad_pos": "",
+          "expected_broad_pos": "AUX",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "God",
+              "tag": "NNP",
+              "broad_pos": "PROPN",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "willing",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 1,
+              "start": 4,
+              "end": 11
+            },
+            {
+              "token": "...",
+              "tag": ":",
+              "broad_pos": "",
+              "token_index": 2,
+              "start": 11,
+              "end": 14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "070",
+      "english_lemma": "like",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=like&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 55,
+        "retrieved": 30
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": [
+        {
+          "sentence_id": 7587481,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 2,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "sugar",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 7,
+              "end": 12
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 12,
+              "end": 13
+            }
+          ]
+        },
+        {
+          "sentence_id": 7067949,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 2,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "peas",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 7,
+              "end": 11
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 11,
+              "end": 12
+            }
+          ]
+        },
+        {
+          "sentence_id": 3524072,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "coffee",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 7,
+              "end": 13
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 13,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "sentence_id": 435162,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "sports",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 7,
+              "end": 13
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 13,
+              "end": 14
+            }
+          ]
+        },
+        {
+          "sentence_id": 255034,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "chocolate",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 7,
+              "end": 16
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 16,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "sentence_id": 253293,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "tea",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 10,
+              "end": 11
+            }
+          ]
+        },
+        {
+          "sentence_id": 1887540,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 2,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "your",
+              "tag": "PRP$",
+              "broad_pos": "PRON",
+              "token_index": 2,
+              "start": 7,
+              "end": 11
+            },
+            {
+              "token": "scarf",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 3,
+              "start": 12,
+              "end": 17
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 4,
+              "start": 17,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "sentence_id": 256172,
+          "target_count": 1,
+          "target_pos": "VBP",
+          "target_broad_pos": "VERB",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "like",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "to",
+              "tag": "TO",
+              "broad_pos": "ADP",
+              "token_index": 2,
+              "start": 7,
+              "end": 9
+            },
+            {
+              "token": "swim",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 10,
+              "end": 14
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 4,
+              "start": 14,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "040",
+      "english_lemma": "release",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=release&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 1,
+        "retrieved": 1
+      },
+      "selection_reason": "TARGET_OR_POS_CONTEXT_REVIEW",
+      "review_candidates": [
+        {
+          "sentence_id": 9143454,
+          "target_count": 1,
+          "target_pos": "NN",
+          "target_broad_pos": "NOUN",
+          "expected_broad_pos": "VERB",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "After",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 0,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "token": "the",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 1,
+              "start": 6,
+              "end": 9
+            },
+            {
+              "token": "release",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 10,
+              "end": 17
+            },
+            {
+              "token": "of",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 3,
+              "start": 18,
+              "end": 20
+            },
+            {
+              "token": "his",
+              "tag": "PRP$",
+              "broad_pos": "PRON",
+              "token_index": 4,
+              "start": 21,
+              "end": 24
+            },
+            {
+              "token": "controversial",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 5,
+              "start": 25,
+              "end": 38
+            },
+            {
+              "token": "film",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 6,
+              "start": 39,
+              "end": 43
+            },
+            {
+              "token": ";",
+              "tag": ":",
+              "broad_pos": "",
+              "token_index": 7,
+              "start": 43,
+              "end": 44
+            },
+            {
+              "token": "he",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 8,
+              "start": 45,
+              "end": 47
+            },
+            {
+              "token": "was",
+              "tag": "VBD",
+              "broad_pos": "VERB",
+              "token_index": 9,
+              "start": 48,
+              "end": 51
+            },
+            {
+              "token": "harassed",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 10,
+              "start": 52,
+              "end": 60
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 11,
+              "start": 60,
+              "end": 61
+            },
+            {
+              "token": "shamed",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 12,
+              "start": 62,
+              "end": 68
+            },
+            {
+              "token": "and",
+              "tag": "CC",
+              "broad_pos": "CONJ",
+              "token_index": 13,
+              "start": 69,
+              "end": 72
+            },
+            {
+              "token": "eventually",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 14,
+              "start": 73,
+              "end": 83
+            },
+            {
+              "token": "killed",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 15,
+              "start": 84,
+              "end": 90
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 16,
+              "start": 90,
+              "end": 91
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "080",
+      "english_lemma": "browsing",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=browsing&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "060",
+      "english_lemma": "new",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=new&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 18,
+        "retrieved": 18
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": [
+        {
+          "sentence_id": 361350,
+          "target_count": 1,
+          "target_pos": "NNP",
+          "target_broad_pos": "PROPN",
+          "expected_broad_pos": "ADJ",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "Happy",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 0,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "token": "New",
+              "tag": "NNP",
+              "broad_pos": "PROPN",
+              "token_index": 1,
+              "start": 6,
+              "end": 9
+            },
+            {
+              "token": "Year",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 10,
+              "end": 14
+            },
+            {
+              "token": "!",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 14,
+              "end": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "080",
+      "english_lemma": "model",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=model&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "100",
+      "english_lemma": "Astra",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Astra&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "130",
+      "english_lemma": "safety",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=safety&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "140",
+      "english_lemma": "concerns",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=concerns&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 1,
+        "retrieved": 1
+      },
+      "selection_reason": "TARGET_ABSENT_OR_REPEATED_IN_SEARCH_RESULTS",
+      "review_candidates": [
+        {
+          "sentence_id": 3921003,
+          "target_count": 0,
+          "target_pos": "",
+          "target_broad_pos": "",
+          "expected_broad_pos": "NOUN",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "They",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "token": "'re",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "token": "concerned",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 2,
+              "start": 8,
+              "end": 17
+            },
+            {
+              "token": "about",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 3,
+              "start": 18,
+              "end": 23
+            },
+            {
+              "token": "him",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 4,
+              "start": 24,
+              "end": 27
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 5,
+              "start": 27,
+              "end": 28
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "190",
+      "english_lemma": "Tuesday",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Tuesday&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 1,
+        "retrieved": 1
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "030",
+      "english_lemma": "system",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=system&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 1,
+        "retrieved": 1
+      },
+      "selection_reason": "TARGET_ABSENT_OR_REPEATED_IN_SEARCH_RESULTS",
+      "review_candidates": [
+        {
+          "sentence_id": 13388274,
+          "target_count": 0,
+          "target_pos": "",
+          "target_broad_pos": "",
+          "expected_broad_pos": "NOUN",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "Floods",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 0,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "token": "can",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 1,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": "be",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 2,
+              "start": 11,
+              "end": 13
+            },
+            {
+              "token": "caused",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "token": "by",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 4,
+              "start": 21,
+              "end": 23
+            },
+            {
+              "token": "local",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 5,
+              "start": 24,
+              "end": 29
+            },
+            {
+              "token": "systemic",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 6,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "token": "troubles",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 7,
+              "start": 39,
+              "end": 47
+            },
+            {
+              "token": "with",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 8,
+              "start": 48,
+              "end": 52
+            },
+            {
+              "token": "drainage",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 9,
+              "start": 53,
+              "end": 61
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 10,
+              "start": 61,
+              "end": 62
+            },
+            {
+              "token": "which",
+              "tag": "WDT",
+              "broad_pos": "DET",
+              "token_index": 11,
+              "start": 63,
+              "end": 68
+            },
+            {
+              "token": "can",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 12,
+              "start": 69,
+              "end": 72
+            },
+            {
+              "token": "come",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 13,
+              "start": 73,
+              "end": 77
+            },
+            {
+              "token": "about",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 14,
+              "start": 78,
+              "end": 83
+            },
+            {
+              "token": "for",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 15,
+              "start": 84,
+              "end": 87
+            },
+            {
+              "token": "various",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 16,
+              "start": 88,
+              "end": 95
+            },
+            {
+              "token": "reasons",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 17,
+              "start": 96,
+              "end": 103
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 18,
+              "start": 103,
+              "end": 104
+            },
+            {
+              "token": "though",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 19,
+              "start": 105,
+              "end": 111
+            },
+            {
+              "token": "especially",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 20,
+              "start": 112,
+              "end": 122
+            },
+            {
+              "token": "by",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 21,
+              "start": 123,
+              "end": 125
+            },
+            {
+              "token": "human",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 22,
+              "start": 126,
+              "end": 131
+            },
+            {
+              "token": "carelessness",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 23,
+              "start": 132,
+              "end": 144
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 24,
+              "start": 144,
+              "end": 145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "060",
+      "english_lemma": "tasks",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=tasks&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "100",
+      "english_lemma": "web",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=web&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "170",
+      "english_lemma": "quite",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=quite&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 4,
+        "retrieved": 4
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "180",
+      "english_lemma": "meet",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=meet&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 10,
+        "retrieved": 10
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "200",
+      "english_lemma": "bar",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=bar&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "230",
+      "english_lemma": "company",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=company&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "250",
+      "english_lemma": "Saachi",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Saachi&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "270",
+      "english_lemma": "head",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=head&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 4,
+        "retrieved": 4
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "290",
+      "english_lemma": "safety",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=safety&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "300",
+      "english_lemma": "systems",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=systems&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 1,
+        "retrieved": 1
+      },
+      "selection_reason": "TARGET_ABSENT_OR_REPEATED_IN_SEARCH_RESULTS",
+      "review_candidates": [
+        {
+          "sentence_id": 13388274,
+          "target_count": 0,
+          "target_pos": "",
+          "target_broad_pos": "",
+          "expected_broad_pos": "NOUN",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "Floods",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 0,
+              "start": 0,
+              "end": 6
+            },
+            {
+              "token": "can",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 1,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": "be",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 2,
+              "start": 11,
+              "end": 13
+            },
+            {
+              "token": "caused",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 14,
+              "end": 20
+            },
+            {
+              "token": "by",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 4,
+              "start": 21,
+              "end": 23
+            },
+            {
+              "token": "local",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 5,
+              "start": 24,
+              "end": 29
+            },
+            {
+              "token": "systemic",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 6,
+              "start": 30,
+              "end": 38
+            },
+            {
+              "token": "troubles",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 7,
+              "start": 39,
+              "end": 47
+            },
+            {
+              "token": "with",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 8,
+              "start": 48,
+              "end": 52
+            },
+            {
+              "token": "drainage",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 9,
+              "start": 53,
+              "end": 61
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 10,
+              "start": 61,
+              "end": 62
+            },
+            {
+              "token": "which",
+              "tag": "WDT",
+              "broad_pos": "DET",
+              "token_index": 11,
+              "start": 63,
+              "end": 68
+            },
+            {
+              "token": "can",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 12,
+              "start": 69,
+              "end": 72
+            },
+            {
+              "token": "come",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 13,
+              "start": 73,
+              "end": 77
+            },
+            {
+              "token": "about",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 14,
+              "start": 78,
+              "end": 83
+            },
+            {
+              "token": "for",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 15,
+              "start": 84,
+              "end": 87
+            },
+            {
+              "token": "various",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 16,
+              "start": 88,
+              "end": 95
+            },
+            {
+              "token": "reasons",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 17,
+              "start": 96,
+              "end": 103
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 18,
+              "start": 103,
+              "end": 104
+            },
+            {
+              "token": "though",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 19,
+              "start": 105,
+              "end": 111
+            },
+            {
+              "token": "especially",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 20,
+              "start": 112,
+              "end": 122
+            },
+            {
+              "token": "by",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 21,
+              "start": 123,
+              "end": 125
+            },
+            {
+              "token": "human",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 22,
+              "start": 126,
+              "end": 131
+            },
+            {
+              "token": "carelessness",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 23,
+              "start": 132,
+              "end": 144
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 24,
+              "start": 144,
+              "end": 145
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "330",
+      "english_lemma": "said",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=said&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 14,
+        "retrieved": 14
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "030",
+      "english_lemma": "not",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=not&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 63,
+        "retrieved": 30
+      },
+      "selection_reason": "TARGET_OR_POS_CONTEXT_REVIEW",
+      "review_candidates": [
+        {
+          "sentence_id": 4844536,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "If",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 1,
+              "start": 3,
+              "end": 6
+            },
+            {
+              "token": "now",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 10,
+              "end": 11
+            },
+            {
+              "token": "when",
+              "tag": "WRB",
+              "broad_pos": "ADV",
+              "token_index": 4,
+              "start": 12,
+              "end": 16
+            },
+            {
+              "token": "?",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 5,
+              "start": 16,
+              "end": 17
+            }
+          ]
+        },
+        {
+          "sentence_id": 456233,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "It",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 4
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 5,
+              "end": 8
+            },
+            {
+              "token": "practical",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 3,
+              "start": 9,
+              "end": 18
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 4,
+              "start": 18,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "sentence_id": 7587325,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "No",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 1,
+              "start": 2,
+              "end": 3
+            },
+            {
+              "token": "it",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 2,
+              "start": 4,
+              "end": 6
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 6,
+              "end": 8
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 4,
+              "start": 9,
+              "end": 12
+            },
+            {
+              "token": "easy",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 5,
+              "start": 13,
+              "end": 17
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 17,
+              "end": 18
+            }
+          ]
+        },
+        {
+          "sentence_id": 5752237,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "We",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": "'re",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 5
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 6,
+              "end": 9
+            },
+            {
+              "token": "against",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 3,
+              "start": 10,
+              "end": 17
+            },
+            {
+              "token": "it",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 4,
+              "start": 18,
+              "end": 20
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 5,
+              "start": 20,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "sentence_id": 4091709,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "am",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 4
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 5,
+              "end": 8
+            },
+            {
+              "token": "married",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 9,
+              "end": 16
+            },
+            {
+              "token": "yet",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 4,
+              "start": 17,
+              "end": 20
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 5,
+              "start": 20,
+              "end": 21
+            }
+          ]
+        },
+        {
+          "sentence_id": 2301440,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "He",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 4
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 5,
+              "end": 8
+            },
+            {
+              "token": "a",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 3,
+              "start": 9,
+              "end": 10
+            },
+            {
+              "token": "criminal",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 4,
+              "start": 11,
+              "end": 19
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 5,
+              "start": 19,
+              "end": 20
+            }
+          ]
+        },
+        {
+          "sentence_id": 931500,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "Tom",
+              "tag": "NNP",
+              "broad_pos": "PROPN",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "does",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 4,
+              "end": 8
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 9,
+              "end": 12
+            },
+            {
+              "token": "love",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 13,
+              "end": 17
+            },
+            {
+              "token": "cheese",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 4,
+              "start": 18,
+              "end": 24
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 5,
+              "start": 24,
+              "end": 25
+            }
+          ]
+        },
+        {
+          "sentence_id": 293617,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "He",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 3,
+              "end": 5
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 6,
+              "end": 9
+            },
+            {
+              "token": "a",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 3,
+              "start": 10,
+              "end": 11
+            },
+            {
+              "token": "doctor",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 4,
+              "start": 12,
+              "end": 18
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 5,
+              "start": 18,
+              "end": 19
+            }
+          ]
+        },
+        {
+          "sentence_id": 10027701,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "Russian",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 0,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 8,
+              "end": 10
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "token": "an",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 3,
+              "start": 15,
+              "end": 17
+            },
+            {
+              "token": "easy",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 4,
+              "start": 18,
+              "end": 22
+            },
+            {
+              "token": "language",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 5,
+              "start": 23,
+              "end": 31
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 31,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "sentence_id": 7589599,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 2,
+          "tag_records": [
+            {
+              "token": "Not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "everyone",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 1,
+              "start": 4,
+              "end": 12
+            },
+            {
+              "token": "was",
+              "tag": "VBD",
+              "broad_pos": "VERB",
+              "token_index": 2,
+              "start": 13,
+              "end": 16
+            },
+            {
+              "token": "happy",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 3,
+              "start": 17,
+              "end": 22
+            },
+            {
+              "token": "about",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 4,
+              "start": 23,
+              "end": 28
+            },
+            {
+              "token": "this",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 5,
+              "start": 29,
+              "end": 33
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 33,
+              "end": 34
+            }
+          ]
+        },
+        {
+          "sentence_id": 2566202,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 2,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "know",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 6
+            },
+            {
+              "token": "it",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 2,
+              "start": 7,
+              "end": 9
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 9,
+              "end": 11
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 4,
+              "start": 12,
+              "end": 15
+            },
+            {
+              "token": "kosher",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 5,
+              "start": 16,
+              "end": 22
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 22,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "sentence_id": 1440185,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "That",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 4,
+              "end": 6
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": "the",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 3,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "token": "right",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 4,
+              "start": 15,
+              "end": 20
+            },
+            {
+              "token": "answer",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 5,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 27,
+              "end": 28
+            }
+          ]
+        },
+        {
+          "sentence_id": 1112466,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "That",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 4,
+              "end": 6
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": "what",
+              "tag": "WP",
+              "broad_pos": "PRON",
+              "token_index": 3,
+              "start": 11,
+              "end": 15
+            },
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 4,
+              "start": 16,
+              "end": 17
+            },
+            {
+              "token": "meant",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 5,
+              "start": 18,
+              "end": 23
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 23,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "sentence_id": 1020951,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "'m",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 1,
+              "end": 3
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "token": "afraid",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 3,
+              "start": 8,
+              "end": 14
+            },
+            {
+              "token": "of",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 4,
+              "start": 15,
+              "end": 17
+            },
+            {
+              "token": "anything",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 5,
+              "start": 18,
+              "end": 26
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 26,
+              "end": 27
+            }
+          ]
+        },
+        {
+          "sentence_id": 609518,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "English",
+              "tag": "NNP",
+              "broad_pos": "PROPN",
+              "token_index": 0,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 8,
+              "end": 10
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "token": "my",
+              "tag": "PRP$",
+              "broad_pos": "PRON",
+              "token_index": 3,
+              "start": 15,
+              "end": 17
+            },
+            {
+              "token": "mother",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 4,
+              "start": 18,
+              "end": 24
+            },
+            {
+              "token": "tongue",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 5,
+              "start": 25,
+              "end": 31
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 31,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "sentence_id": 460334,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "Greek",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 0,
+              "start": 0,
+              "end": 5
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 6,
+              "end": 8
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 9,
+              "end": 12
+            },
+            {
+              "token": "an",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 3,
+              "start": 13,
+              "end": 15
+            },
+            {
+              "token": "easy",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 4,
+              "start": 16,
+              "end": 20
+            },
+            {
+              "token": "language",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 5,
+              "start": 21,
+              "end": 29
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 29,
+              "end": 30
+            }
+          ]
+        },
+        {
+          "sentence_id": 287923,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "His",
+              "tag": "PRP$",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "story",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 1,
+              "start": 4,
+              "end": 9
+            },
+            {
+              "token": "may",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 2,
+              "start": 10,
+              "end": 13
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 3,
+              "start": 14,
+              "end": 17
+            },
+            {
+              "token": "be",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 4,
+              "start": 18,
+              "end": 20
+            },
+            {
+              "token": "true",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 5,
+              "start": 21,
+              "end": 25
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 25,
+              "end": 26
+            }
+          ]
+        },
+        {
+          "sentence_id": 272928,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "The",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "doctor",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 1,
+              "start": 4,
+              "end": 10
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 2,
+              "start": 11,
+              "end": 13
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 3,
+              "start": 14,
+              "end": 17
+            },
+            {
+              "token": "available",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 4,
+              "start": 18,
+              "end": 27
+            },
+            {
+              "token": "now",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 5,
+              "start": 28,
+              "end": 31
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 31,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "sentence_id": 67688,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "do",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 4
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 5,
+              "end": 8
+            },
+            {
+              "token": "have",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 9,
+              "end": 13
+            },
+            {
+              "token": "much",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 4,
+              "start": 14,
+              "end": 18
+            },
+            {
+              "token": "time",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 5,
+              "start": 19,
+              "end": 23
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 23,
+              "end": 24
+            }
+          ]
+        },
+        {
+          "sentence_id": 17808,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "You",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "may",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 1,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "token": "or",
+              "tag": "CC",
+              "broad_pos": "CONJ",
+              "token_index": 2,
+              "start": 8,
+              "end": 10
+            },
+            {
+              "token": "may",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 3,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 4,
+              "start": 15,
+              "end": 18
+            },
+            {
+              "token": "win",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 5,
+              "start": 19,
+              "end": 22
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 6,
+              "start": 22,
+              "end": 23
+            }
+          ]
+        },
+        {
+          "sentence_id": 6715024,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 3,
+          "tag_records": [
+            {
+              "token": "It",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 4
+            },
+            {
+              "token": "good",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 2,
+              "start": 5,
+              "end": 9
+            },
+            {
+              "token": ",",
+              "tag": ",",
+              "broad_pos": "",
+              "token_index": 3,
+              "start": 9,
+              "end": 10
+            },
+            {
+              "token": "but",
+              "tag": "CC",
+              "broad_pos": "CONJ",
+              "token_index": 4,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 5,
+              "start": 15,
+              "end": 18
+            },
+            {
+              "token": "good",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 6,
+              "start": 19,
+              "end": 23
+            },
+            {
+              "token": "enough",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 7,
+              "start": 24,
+              "end": 30
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 8,
+              "start": 30,
+              "end": 31
+            }
+          ]
+        },
+        {
+          "sentence_id": 2545319,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "'m",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 1,
+              "end": 3
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "token": "that",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 3,
+              "start": 8,
+              "end": 12
+            },
+            {
+              "token": "kind",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 4,
+              "start": 13,
+              "end": 17
+            },
+            {
+              "token": "of",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 5,
+              "start": 18,
+              "end": 20
+            },
+            {
+              "token": "guy",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 6,
+              "start": 21,
+              "end": 24
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 7,
+              "start": 24,
+              "end": 25
+            }
+          ]
+        },
+        {
+          "sentence_id": 875902,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "Belgium",
+              "tag": "NNP",
+              "broad_pos": "PROPN",
+              "token_index": 0,
+              "start": 0,
+              "end": 7
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 8,
+              "end": 10
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 11,
+              "end": 14
+            },
+            {
+              "token": "as",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 3,
+              "start": 15,
+              "end": 17
+            },
+            {
+              "token": "big",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 4,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "token": "as",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 5,
+              "start": 22,
+              "end": 24
+            },
+            {
+              "token": "France",
+              "tag": "NNP",
+              "broad_pos": "PROPN",
+              "token_index": 6,
+              "start": 25,
+              "end": 31
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 7,
+              "start": 31,
+              "end": 32
+            }
+          ]
+        },
+        {
+          "sentence_id": 780840,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "bought",
+              "tag": "VBD",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 2,
+              "end": 8
+            },
+            {
+              "token": "a",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 2,
+              "start": 9,
+              "end": 10
+            },
+            {
+              "token": "camera",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 3,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 4,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "token": "long",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 5,
+              "start": 22,
+              "end": 26
+            },
+            {
+              "token": "ago",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 6,
+              "start": 27,
+              "end": 30
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 7,
+              "start": 30,
+              "end": 31
+            }
+          ]
+        },
+        {
+          "sentence_id": 301550,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "He",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 2
+            },
+            {
+              "token": "did",
+              "tag": "VBD",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 3,
+              "end": 6
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": "appear",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 11,
+              "end": 17
+            },
+            {
+              "token": "until",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 4,
+              "start": 18,
+              "end": 23
+            },
+            {
+              "token": "about",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 5,
+              "start": 24,
+              "end": 29
+            },
+            {
+              "token": "noon",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 6,
+              "start": 30,
+              "end": 34
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 7,
+              "start": 34,
+              "end": 35
+            }
+          ]
+        },
+        {
+          "sentence_id": 60719,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "This",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "token": "glue",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 1,
+              "start": 5,
+              "end": 9
+            },
+            {
+              "token": "does",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 2,
+              "start": 10,
+              "end": 14
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 3,
+              "start": 15,
+              "end": 18
+            },
+            {
+              "token": "adhere",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 4,
+              "start": 19,
+              "end": 25
+            },
+            {
+              "token": "to",
+              "tag": "TO",
+              "broad_pos": "ADP",
+              "token_index": 5,
+              "start": 26,
+              "end": 28
+            },
+            {
+              "token": "plastic",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 6,
+              "start": 29,
+              "end": 36
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 7,
+              "start": 36,
+              "end": 37
+            }
+          ]
+        },
+        {
+          "sentence_id": 49647,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 2,
+          "tag_records": [
+            {
+              "token": "The",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "chair",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 1,
+              "start": 4,
+              "end": 9
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 2,
+              "start": 10,
+              "end": 12
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 3,
+              "start": 13,
+              "end": 16
+            },
+            {
+              "token": "near",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 4,
+              "start": 17,
+              "end": 21
+            },
+            {
+              "token": "the",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 5,
+              "start": 22,
+              "end": 25
+            },
+            {
+              "token": "window",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 6,
+              "start": 26,
+              "end": 32
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 7,
+              "start": 32,
+              "end": 33
+            }
+          ]
+        },
+        {
+          "sentence_id": 3077623,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "This",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "token": "is",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 5,
+              "end": 7
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 8,
+              "end": 11
+            },
+            {
+              "token": "what",
+              "tag": "WP",
+              "broad_pos": "PRON",
+              "token_index": 3,
+              "start": 12,
+              "end": 16
+            },
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 4,
+              "start": 17,
+              "end": 18
+            },
+            {
+              "token": "wanted",
+              "tag": "VBD",
+              "broad_pos": "VERB",
+              "token_index": 5,
+              "start": 19,
+              "end": 25
+            },
+            {
+              "token": "to",
+              "tag": "TO",
+              "broad_pos": "ADP",
+              "token_index": 6,
+              "start": 26,
+              "end": 28
+            },
+            {
+              "token": "say",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 7,
+              "start": 29,
+              "end": 32
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 8,
+              "start": 32,
+              "end": 33
+            }
+          ]
+        },
+        {
+          "sentence_id": 2064950,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "That",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 4
+            },
+            {
+              "token": "'s",
+              "tag": "VBZ",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 4,
+              "end": 6
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 7,
+              "end": 10
+            },
+            {
+              "token": "something",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 3,
+              "start": 11,
+              "end": 20
+            },
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 4,
+              "start": 21,
+              "end": 22
+            },
+            {
+              "token": "would",
+              "tag": "MD",
+              "broad_pos": "AUX",
+              "token_index": 5,
+              "start": 23,
+              "end": 28
+            },
+            {
+              "token": "joke",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 6,
+              "start": 29,
+              "end": 33
+            },
+            {
+              "token": "about",
+              "tag": "IN",
+              "broad_pos": "ADP",
+              "token_index": 7,
+              "start": 34,
+              "end": 39
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 8,
+              "start": 39,
+              "end": 40
+            }
+          ]
+        },
+        {
+          "sentence_id": 1504389,
+          "target_count": 1,
+          "target_pos": "RB",
+          "target_broad_pos": "ADV",
+          "expected_broad_pos": "PART",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "I",
+              "tag": "PRP",
+              "broad_pos": "PRON",
+              "token_index": 0,
+              "start": 0,
+              "end": 1
+            },
+            {
+              "token": "'m",
+              "tag": "VBP",
+              "broad_pos": "VERB",
+              "token_index": 1,
+              "start": 1,
+              "end": 3
+            },
+            {
+              "token": "not",
+              "tag": "RB",
+              "broad_pos": "ADV",
+              "token_index": 2,
+              "start": 4,
+              "end": 7
+            },
+            {
+              "token": "going",
+              "tag": "VBG",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 8,
+              "end": 13
+            },
+            {
+              "token": "to",
+              "tag": "TO",
+              "broad_pos": "ADP",
+              "token_index": 4,
+              "start": 14,
+              "end": 16
+            },
+            {
+              "token": "the",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 5,
+              "start": 17,
+              "end": 20
+            },
+            {
+              "token": "movies",
+              "tag": "NNS",
+              "broad_pos": "NOUN",
+              "token_index": 6,
+              "start": 21,
+              "end": 27
+            },
+            {
+              "token": "tomorrow",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 7,
+              "start": 28,
+              "end": 36
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 8,
+              "start": 36,
+              "end": 37
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "110",
+      "english_lemma": "due",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=due&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 1,
+        "retrieved": 1
+      },
+      "selection_reason": "TARGET_OR_POS_CONTEXT_REVIEW",
+      "review_candidates": [
+        {
+          "sentence_id": 26753,
+          "target_count": 1,
+          "target_pos": "JJ",
+          "target_broad_pos": "ADJ",
+          "expected_broad_pos": "ADP",
+          "paired_urdu_count": 1,
+          "tag_records": [
+            {
+              "token": "The",
+              "tag": "DT",
+              "broad_pos": "DET",
+              "token_index": 0,
+              "start": 0,
+              "end": 3
+            },
+            {
+              "token": "baseball",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 1,
+              "start": 4,
+              "end": 12
+            },
+            {
+              "token": "game",
+              "tag": "NN",
+              "broad_pos": "NOUN",
+              "token_index": 2,
+              "start": 13,
+              "end": 17
+            },
+            {
+              "token": "was",
+              "tag": "VBD",
+              "broad_pos": "VERB",
+              "token_index": 3,
+              "start": 18,
+              "end": 21
+            },
+            {
+              "token": "called",
+              "tag": "VBN",
+              "broad_pos": "VERB",
+              "token_index": 4,
+              "start": 22,
+              "end": 28
+            },
+            {
+              "token": "off",
+              "tag": "RP",
+              "broad_pos": "PART",
+              "token_index": 5,
+              "start": 29,
+              "end": 32
+            },
+            {
+              "token": "due",
+              "tag": "JJ",
+              "broad_pos": "ADJ",
+              "token_index": 6,
+              "start": 33,
+              "end": 36
+            },
+            {
+              "token": "to",
+              "tag": "TO",
+              "broad_pos": "ADP",
+              "token_index": 7,
+              "start": 37,
+              "end": 39
+            },
+            {
+              "token": "rain",
+              "tag": "VB",
+              "broad_pos": "VERB",
+              "token_index": 8,
+              "start": 40,
+              "end": 44
+            },
+            {
+              "token": ".",
+              "tag": ".",
+              "broad_pos": "",
+              "token_index": 9,
+              "start": 44,
+              "end": 45
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "180",
+      "english_lemma": "on",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=on&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 57,
+        "retrieved": 30
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "110",
+      "english_lemma": "and",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=and&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 87,
+        "retrieved": 30
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "150",
+      "english_lemma": "itself",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=itself&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "161",
+      "english_lemma": "n't",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=n%27t&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 0,
+        "retrieved": 0
+      },
+      "selection_reason": "NO_TATOEBA_DIRECT_URDU_PAIR_RETURNED",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "210",
+      "english_lemma": "of",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=of&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 151,
+        "retrieved": 30
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "280",
+      "english_lemma": "of",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=of&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 151,
+        "retrieved": 30
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "310",
+      "english_lemma": "at",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=at&trans%3Alang=urd&trans%3Ais_direct=yes&showtrans=matching&sort=relevance&limit=30",
+        "total": 60,
+        "retrieved": 30
+      },
+      "selection_reason": "TATOEBA_DIRECT_PAIR_TARGET_ONCE_CONTEXTUAL_BROAD_POS_MATCH",
+      "review_candidates": []
+    }
+  ]
+}

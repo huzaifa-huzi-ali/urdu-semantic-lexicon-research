@@ -1,0 +1,70 @@
+{
+  "schema": "phase61_english_context_simalign_pos_v1",
+  "phase6_audit_path": "data/experiments/phase6_tatoeba_pos_context_audit.tsv",
+  "phase54_audit_path": "data/experiments/phase54_unified_pos_evidence_audit.tsv",
+  "phase55_audit_path": "data/experiments/phase55_reviewed_pos_resolution_audit.tsv",
+  "expected_candidate_count": 33,
+  "english_pos_tagger": {
+    "provider": "NLTK",
+    "version": "3.10.3",
+    "model": "averaged_perceptron_tagger_eng",
+    "tagset": "Penn Treebank",
+    "nltk_data_path": ".nltk_data"
+  },
+  "tatoeba": {
+    "api_base": "https://api.tatoeba.org/v1/sentences",
+    "language": "eng",
+    "limit": 30,
+    "sort": "words",
+    "include_unapproved": false,
+    "showtrans": "none",
+    "timeout_seconds": 30,
+    "request_delay_seconds": 0.1,
+    "official_api_only": true
+  },
+  "nllb": {
+    "model_name": "facebook/nllb-200-distilled-600M",
+    "local_model_path": ".hf_models/facebook/nllb-200-distilled-600M",
+    "local_files_only": true,
+    "source_language": "eng_Latn",
+    "target_language": "urd_Arab",
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 128
+  },
+  "simalign": {
+    "enabled": true,
+    "provider": "cisnlp/simalign",
+    "package": "simalign",
+    "package_version": "0.4",
+    "model": "bert",
+    "model_id": "bert-base-multilingual-cased",
+    "canonical_model_id": "google-bert/bert-base-multilingual-cased",
+    "resolved_revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+    "download_started_at_utc": "2026-10-14T22:04:53Z",
+    "download_completed_at_utc": "2026-10-14T22:22:14Z",
+    "license": "apache-2.0",
+    "local_cache_path": "C:/Users/LENOVO/.cache/huggingface/hub/models--google-bert--bert-base-multilingual-cased/snapshots/3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+    "download_status": "complete",
+    "model_local_cache_required": true,
+    "local_files_only": true,
+    "token_type": "bpe",
+    "matching_methods": "mai",
+    "selected_method": "itermax",
+    "device": "cpu",
+    "layer": 8
+  },
+  "hmm": {
+    "provider_name": "peermohtaram_urdu_pos_tagger",
+    "training_data_path": "tools/Urdu-POS-Tagger/Training_data.txt",
+    "load_once_per_run": true
+  },
+  "outputs": {
+    "english_context_retrieval_path": "data/external/tatoeba_phase61/english_context_retrieval.tsv",
+    "retrieval_manifest_path": "data/external/tatoeba_phase61/retrieval_manifest.json",
+    "audit_path": "data/experiments/phase61_english_context_simalign_pos_audit.tsv",
+    "review_queue_path": "data/experiments/phase61_english_context_simalign_pos_review_queue.tsv",
+    "documentation_page_path": "outputs/phase_documentation/phase_06_1.html",
+    "report_path": "outputs/reports/phase61_english_context_simalign_pos_report.md"
+  }
+}

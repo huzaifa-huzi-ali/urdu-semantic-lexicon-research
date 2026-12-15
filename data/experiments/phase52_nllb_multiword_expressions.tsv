@@ -1,0 +1,8 @@
+document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	english_usas_tags	nllb_urdu_candidate	projected_cle_urdu_pos	source_group	exclusion_reason
+0000003	050	its	APPGE	PRON	Z8	اس کا	PRP	MWE	MULTIWORD_URDU_OUTPUT
+0000003	120	to	II22	ADP	A2.2[i1.2.2 Z5	کرنے کے لئے	PSP	MWE	MULTIWORD_URDU_OUTPUT
+0000003	170	confirmed	VVN	VERB	A7+ Q2.2 S9@	تصدیق شدہ	VBI	MWE	MULTIWORD_URDU_OUTPUT
+0000007	040	which	DDQ	DET	Z8 Z5	جس میں		MWE	MULTIWORD_URDU_OUTPUT
+0000007	050	performs	VVZ	VERB	A1.1.1 K4 X9.2+	انجام دیتا ہے	VBI	MWE	MULTIWORD_URDU_OUTPUT
+0000007	120	using	VVG	VERB	A1.5.1 S7.1+	استعمال کرتے ہوئے	VBI	MWE	MULTIWORD_URDU_OUTPUT
+0000007	140	by	II	ADP	S5-[i2.2.1 Z5	کے ذریعے	PSP	MWE	MULTIWORD_URDU_OUTPUT

@@ -1,0 +1,7 @@
+document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	nllb_normalized_urdu_candidate	indictrans_normalized_urdu_candidate	projected_cle_urdu_pos	projected_urdu_broad_pos	third_model_candidate	external_dictionary_candidate	selected_candidate	selection_reason	reviewer_status
+0000003	040	release	VVI	VERB	رہائی	ریلیز	VBI	VERB					
+0000003	100	Astra	NP1	PROPN	آسٹر	استرا	NNP	PROPN					
+0000003	130	safety	NN1	NOUN	حفاظت	تحفظ	NN	NOUN					
+0000007	170	quite	RR@	ADV	بہت	کافی	RB	ADV					
+0000007	180	meet	VVI	VERB	ملنا	ملاقات	VBI	VERB					
+0000007	290	safety	NN1	NOUN	حفاظت	تحفظ	NN	NOUN					

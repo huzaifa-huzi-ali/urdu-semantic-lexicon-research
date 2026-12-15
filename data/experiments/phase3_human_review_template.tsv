@@ -1,0 +1,97 @@
+document_id	token_id	english_lemma	english_c7_pos	english_usas_tags	provider_id	normalized_urdu_candidate	reviewer_correct_urdu_lemma	reviewer_correct_lexical_pos	accept_for_final	reviewer_notes
+0000003	020	will	VM	T1.1.3	nllb_200_local	ہونگے				
+0000003	030	not	XX	Z6	nllb_200_local	نہیں				
+0000003	040	release	VVI	A1.7- A9-	nllb_200_local	رہائی				
+0000003	050	its	APPGE	Z8	nllb_200_local	اس کا				
+0000003	060	new	JJ	T3-	nllb_200_local	نیا				
+0000003	070	AI	NN1	B3 Y2	nllb_200_local	AI				
+0000003	080	model	NN1	O2/A5.4- A4.1 X4.2 A5.1+++ C1/S2mf B5/I3.2/S2mf	nllb_200_local	ماڈل				
+0000003	100	Astra	NP1	Z3	nllb_200_local	آسٹر				
+0000003	110	due	II21	A2.2[i1.2.1	nllb_200_local	ادائگی				
+0000003	120	to	II22	A2.2[i1.2.2 Z5	nllb_200_local	کرنے کے لئے				
+0000003	130	safety	NN1	A15+	nllb_200_local	حفاظت				
+0000003	140	concerns	NN2	E6- I2.1	nllb_200_local	خدشات				
+0000003	150	the	AT	Z5	nllb_200_local	انگریزی				
+0000003	170	confirmed	VVN	A7+ Q2.2 S9@	nllb_200_local	تصدیق شدہ				
+0000003	180	on	II	Z5	nllb_200_local	پر				
+0000003	190	Tuesday	NPD1	T1.3	nllb_200_local	منگل				
+0000007	010	The	AT	Z5	nllb_200_local	ان				
+0000007	020	AI	NN1	B3 Y2	nllb_200_local	AI				
+0000007	030	system	NN1	X4.2 O3 M3 M4 Q1.3 Y2 B1 N2 G1.1c	nllb_200_local	نظام				
+0000007	040	which	DDQ	Z8 Z5	nllb_200_local	جس میں				
+0000007	050	performs	VVZ	A1.1.1 K4 X9.2+	nllb_200_local	انجام دیتا ہے				
+0000007	060	tasks	NN2	A1.1.1 P1	nllb_200_local	کام				
+0000007	070	like	II	Z5	nllb_200_local	جیسے				
+0000007	080	browsing	VVG	X2.4	nllb_200_local	براؤزنگ				
+0000007	090	the	AT	Z5	nllb_200_local	انگریزی				
+0000007	100	web	NN1	Y2 L2 O2	nllb_200_local	ویب				
+0000007	110	and	CC	Z5	nllb_200_local	اور				
+0000007	120	using	VVG	A1.5.1 S7.1+	nllb_200_local	استعمال کرتے ہوئے				
+0000007	140	by	II	S5-[i2.2.1 Z5	nllb_200_local	کے ذریعے				
+0000007	150	itself	PPX1	S5-[i2.2.2 Z8	nllb_200_local	خود				
+0000007	160	did	VDD	Z5 A1.1.1 G2.2- X9.2+ E3- G2.1%	nllb_200_local	کیا				
+0000007	161	n't	XX	Z6	nllb_200_local	نہیں				
+0000007	170	quite	RR@	A13.5 A13.6 A13.2	nllb_200_local	بہت				
+0000007	180	meet	VVI	S3.1 M6 A1.1.1 X9.2+ A6.1+	nllb_200_local	ملنا				
+0000007	190	the	AT	Z5	nllb_200_local	انگریزی				
+0000007	200	bar	NN1	F2/H1c F2/H2 F2/H5 O2 O4.4 S8- G2.1c K2	nllb_200_local	بار				
+0000007	210	of	IO	Z5	nllb_200_local	کے				
+0000007	220	the	AT	Z5	nllb_200_local	انگریزی				
+0000007	230	company	NN1	I2.1/S5+c S5+c G3/S5+c S3.1 K4/S5+c	nllb_200_local	کمپنی				
+0000007	240	standards	NN2	A5.1 G2.2 Q1.1 O2@	nllb_200_local	معیارات				
+0000007	250	Saachi	NP1	Z1mf[i3.2.1 Z3c[i3.2.1	nllb_200_local	ساچی				
+0000007	260	Jain	NP1	Z1mf[i3.2.2 Z3c[i3.2.2	nllb_200_local	جین				
+0000007	270	head	NN1	B1 S7.1+/S2mf P1/S2mf X1 M6 A4.1 S2mf F2 H5/M4%	nllb_200_local	سر				
+0000007	280	of	IO	Z5	nllb_200_local	کے				
+0000007	290	safety	NN1	A15+	nllb_200_local	حفاظت				
+0000007	300	systems	NN2	X4.2 O3 M3 M4 Q1.3 Y2 B1 N2	nllb_200_local	نظام				
+0000007	310	at	II	Z5	nllb_200_local	میں				
+0000007	330	said	VVD	Q2.1	nllb_200_local	کہا				
+0000003	020	will	VM	T1.1.3	indictrans2_200m_local	کرے گا				
+0000003	030	not	XX	Z6	indictrans2_200m_local	نہیں				
+0000003	040	release	VVI	A1.7- A9-	indictrans2_200m_local	ریلیز				
+0000003	050	its	APPGE	Z8	indictrans2_200m_local	اس کا				
+0000003	060	new	JJ	T3-	indictrans2_200m_local	نیا				
+0000003	070	AI	NN1	B3 Y2	indictrans2_200m_local	اے آئی				
+0000003	080	model	NN1	O2/A5.4- A4.1 X4.2 A5.1+++ C1/S2mf B5/I3.2/S2mf	indictrans2_200m_local	ماڈل				
+0000003	100	Astra	NP1	Z3	indictrans2_200m_local	استرا				
+0000003	110	due	II21	A2.2[i1.2.1	indictrans2_200m_local	واجب الادا				
+0000003	120	to	II22	A2.2[i1.2.2 Z5	indictrans2_200m_local	کے لیے				
+0000003	130	safety	NN1	A15+	indictrans2_200m_local	تحفظ				
+0000003	140	concerns	NN2	E6- I2.1	indictrans2_200m_local	خدشات				
+0000003	150	the	AT	Z5	indictrans2_200m_local	دی				
+0000003	170	confirmed	VVN	A7+ Q2.2 S9@	indictrans2_200m_local	تصدیق شدہ				
+0000003	180	on	II	Z5	indictrans2_200m_local	پر				
+0000003	190	Tuesday	NPD1	T1.3	indictrans2_200m_local	منگل				
+0000007	010	The	AT	Z5	indictrans2_200m_local	دی۔				
+0000007	020	AI	NN1	B3 Y2	indictrans2_200m_local	اے آئی				
+0000007	030	system	NN1	X4.2 O3 M3 M4 Q1.3 Y2 B1 N2 G1.1c	indictrans2_200m_local	نظام				
+0000007	040	which	DDQ	Z8 Z5	indictrans2_200m_local	جو				
+0000007	050	performs	VVZ	A1.1.1 K4 X9.2+	indictrans2_200m_local	انجام دیتا ہے				
+0000007	060	tasks	NN2	A1.1.1 P1	indictrans2_200m_local	کام				
+0000007	070	like	II	Z5	indictrans2_200m_local	جیسے				
+0000007	080	browsing	VVG	X2.4	indictrans2_200m_local	براؤزنگ				
+0000007	090	the	AT	Z5	indictrans2_200m_local	دی				
+0000007	100	web	NN1	Y2 L2 O2	indictrans2_200m_local	ویب				
+0000007	110	and	CC	Z5	indictrans2_200m_local	اور				
+0000007	120	using	VVG	A1.5.1 S7.1+	indictrans2_200m_local	استعمال کرنا				
+0000007	140	by	II	S5-[i2.2.1 Z5	indictrans2_200m_local	کے ذریعے				
+0000007	150	itself	PPX1	S5-[i2.2.2 Z8	indictrans2_200m_local	خود				
+0000007	160	did	VDD	Z5 A1.1.1 G2.2- X9.2+ E3- G2.1%	indictrans2_200m_local	کیا				
+0000007	161	n't	XX	Z6	indictrans2_200m_local	نہیں				
+0000007	170	quite	RR@	A13.5 A13.6 A13.2	indictrans2_200m_local	کافی				
+0000007	180	meet	VVI	S3.1 M6 A1.1.1 X9.2+ A6.1+	indictrans2_200m_local	ملاقات				
+0000007	190	the	AT	Z5	indictrans2_200m_local	دی				
+0000007	200	bar	NN1	F2/H1c F2/H2 F2/H5 O2 O4.4 S8- G2.1c K2	indictrans2_200m_local	بار				
+0000007	210	of	IO	Z5	indictrans2_200m_local	سے				
+0000007	220	the	AT	Z5	indictrans2_200m_local	دی				
+0000007	230	company	NN1	I2.1/S5+c S5+c G3/S5+c S3.1 K4/S5+c	indictrans2_200m_local	کمپنی				
+0000007	240	standards	NN2	A5.1 G2.2 Q1.1 O2@	indictrans2_200m_local	معیارات				
+0000007	250	Saachi	NP1	Z1mf[i3.2.1 Z3c[i3.2.1	indictrans2_200m_local	ساچی				
+0000007	260	Jain	NP1	Z1mf[i3.2.2 Z3c[i3.2.2	indictrans2_200m_local	جین				
+0000007	270	head	NN1	B1 S7.1+/S2mf P1/S2mf X1 M6 A4.1 S2mf F2 H5/M4%	indictrans2_200m_local	سر				
+0000007	280	of	IO	Z5	indictrans2_200m_local	سے				
+0000007	290	safety	NN1	A15+	indictrans2_200m_local	تحفظ				
+0000007	300	systems	NN2	X4.2 O3 M3 M4 Q1.3 Y2 B1 N2	indictrans2_200m_local	نظام				
+0000007	310	at	II	Z5	indictrans2_200m_local	میں				
+0000007	330	said	VVD	Q2.1	indictrans2_200m_local	کہا				

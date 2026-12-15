@@ -1,0 +1,28 @@
+{
+  "schema": "phase3_model_benchmark_v1",
+  "purpose": "Local-only comparison of isolated English-lemma translations. No models are downloaded automatically.",
+  "providers": [
+    {
+      "provider_id": "nllb_200_local",
+      "model_name": "facebook/nllb-200-distilled-600M",
+      "local_model_path": ".hf_models/facebook/nllb-200-distilled-600M",
+      "provider_kind": "nllb",
+      "source_language": "eng_Latn",
+      "target_language": "urd_Arab",
+      "local_files_only": true,
+      "trust_remote_code": false,
+      "generation": {"do_sample": false, "num_beams": 1, "max_new_tokens": 32}
+    },
+    {
+      "provider_id": "indictrans2_200m_local",
+      "model_name": "ai4bharat/indictrans2-en-indic-dist-200M",
+      "local_model_path": ".hf_models/ai4bharat/indictrans2-en-indic-dist-200M",
+      "provider_kind": "indictrans2",
+      "source_language": "eng_Latn",
+      "target_language": "urd_Arab",
+      "local_files_only": true,
+      "trust_remote_code": true,
+      "generation": {"do_sample": false, "num_beams": 1, "max_new_tokens": 32}
+    }
+  ]
+}

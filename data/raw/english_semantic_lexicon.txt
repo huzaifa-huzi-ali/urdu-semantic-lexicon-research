@@ -1,0 +1,50 @@
+0000001 002  POST    Word 		      Semantic Tags
+------------------------------------------------------------                   
+0000003 020  VM      will                     T1.1.3 
+0000003 030  XX      not                      Z6 
+0000003 040  VVI     release                  A1.7- A9- 
+0000003 050  APPGE   its                      Z8 
+0000003 060  JJ      new                      T3- 
+0000003 070  NN1     AI                       B3 Y2 
+0000003 080  NN1     model                    O2/A5.4- A4.1 X4.2 A5.1+++ C1/S2mf B5/I3.2/S2mf  
+0000003 100  NP1     Astra                    Z3 
+0000003 110  II21    due                      A2.2[i1.2.1 
+0000003 120  II22    to                       A2.2[i1.2.2 Z5 
+0000003 130  NN1     safety                   A15+ 
+0000003 140  NN2     concerns                 E6- I2.1 
+0000003 150  AT      the                      Z5 
+0000003 170  VVN     confirmed                A7+ Q2.2 S9@ 
+0000003 180  II      on                       Z5 
+0000003 190  NPD1    Tuesday                  T1.3
+0000007 010  AT      The                      Z5 
+0000007 020  NN1     AI                       B3 Y2 
+0000007 030  NN1     system                   X4.2 O3 M3 M4 Q1.3 Y2 B1 N2 G1.1c
+0000007 040  DDQ     which                    Z8 Z5 
+0000007 050  VVZ     performs                 A1.1.1 K4 X9.2+ 
+0000007 060  NN2     tasks                    A1.1.1 P1 
+0000007 070  II      like                     Z5 
+0000007 080  VVG     browsing                 X2.4 
+0000007 090  AT      the                      Z5 
+0000007 100  NN1     web                      Y2 L2 O2 
+0000007 110  CC      and                      Z5 
+0000007 120  VVG     using                    A1.5.1 S7.1+ 
+0000007 140  II      by                       S5-[i2.2.1 Z5 
+0000007 150  PPX1    itself                   S5-[i2.2.2 Z8 
+0000007 160  VDD     did                      Z5 A1.1.1 G2.2- X9.2+ E3- G2.1% 
+0000007 161  XX      n't                      Z6 
+0000007 170  RR@     quite                    A13.5 A13.6 A13.2 
+0000007 180  VVI     meet                     S3.1 M6 A1.1.1 X9.2+ A6.1+ 
+0000007 190  AT      the                      Z5 
+0000007 200  NN1     bar                      F2/H1c F2/H2 F2/H5 O2 O4.4 S8- G2.1c K2 
+0000007 210  IO      of                       Z5 
+0000007 220  AT      the                      Z5 
+0000007 230  NN1     company                  I2.1/S5+c S5+c G3/S5+c S3.1 K4/S5+c 
+0000007 240  NN2     standards                A5.1 G2.2 Q1.1 O2@ 
+0000007 250  NP1     Saachi                   Z1mf[i3.2.1 Z3c[i3.2.1 
+0000007 260  NP1     Jain                     Z1mf[i3.2.2 Z3c[i3.2.2
+0000007 270  NN1     head                     B1 S7.1+/S2mf P1/S2mf X1 M6 A4.1 S2mf F2 H5/M4% 
+0000007 280  IO      of                       Z5 
+0000007 290  NN1     safety                   A15+ 
+0000007 300  NN2     systems                  X4.2 O3 M3 M4 Q1.3 Y2 B1 N2 
+0000007 310  II      at                       Z5 
+0000007 330  VVD     said                     Q2.1 

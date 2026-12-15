@@ -1,0 +1,20 @@
+{
+  "repository_url": "https://github.com/peermohtaram/Urdu-POS-Tagger",
+  "local_repository_path": "tools/Urdu-POS-Tagger",
+  "git_commit": "24748db9aa377cbda16e0889000b5c5480606d92",
+  "training_data_path": "tools/Urdu-POS-Tagger/Training_data.txt",
+  "adapter_module": "src.phase52_open_hmm_adapter",
+  "provider_name": "peermohtaram_urdu_pos_tagger",
+  "tagger_type": "HMM",
+  "source_attribution_required": true,
+  "enabled": true,
+  "qwen_sentence_generator": {
+    "enabled": true,
+    "model_path": ".hf_models/Qwen/Qwen2.5-3B-Instruct",
+    "local_files_only": true,
+    "max_new_tokens": 24,
+    "max_attempts": 2
+  },
+  "last_enable_probe": "nltk 3.10.3 installed in the Phase 5.2 Python environment; repository HMM smoke test completed.",
+  "last_enable_probe_status": "SMOKE_TEST_SUCCEEDED"
+}

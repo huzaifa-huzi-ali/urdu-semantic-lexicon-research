@@ -1,0 +1,71 @@
+source_id	document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	english_usas_tags	selected_external_english_sentence	nllb_urdu_sentence	urdu_realisation	status	reason	raw_simalign_links	raw_udpipe_conllu
+0000003:150	0000003	150	the	AT	DET	Z5	The cat meowed.	بلی نے مچھر کیا.	∅	URDU_ZERO_REALISATION_FUNCTION_WORD	The contextual Urdu translation expresses definiteness without a standalone definite-article token. The nearby SimAlign-linked noun is preserved as raw alignment evidence but is not accepted as the Urdu target.	"{""inter"": [[0, 2], [2, 3], [3, 3]], ""itermax"": [[0, 2], [1, 0], [2, 2], [2, 3], [3, 3]], ""mwmf"": [[0, 2], [1, 0], [2, 2], [2, 3], [3, 3]]}"	"# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = urdu-udtb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = بلی نے مچھر کیا .
+1	بلی	بلی	NOUN	NN	Case=Acc|Gender=Fem|Number=Sing|Person=3	4	nsubj	_	_
+2	نے	نے	ADP	PSP	AdpType=Post	1	case	_	_
+3	مچھر	مچھر	NOUN	NN	Case=Nom|Gender=Masc|Number=Sing|Person=3	4	compound	_	_
+4	کیا	کرنا	VERB	VM	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+5	.	.	PUNCT	SYM	_	4	punct	_	SpaceAfter=No
+
+"
+0000007:010	0000007	010	The	AT	DET	Z5	The door opened.	دروازہ کھل گیا.	∅	URDU_ZERO_REALISATION_FUNCTION_WORD	The contextual Urdu translation expresses definiteness without a standalone definite-article token. The nearby SimAlign-linked noun is preserved as raw alignment evidence but is not accepted as the Urdu target.	"{""inter"": [[0, 0], [2, 2], [3, 2]], ""itermax"": [[0, 0], [1, 0], [2, 2], [3, 2]], ""mwmf"": [[0, 0], [1, 0], [2, 2], [3, 2]]}"	"# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = urdu-udtb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = دروازہ کھل گیا .
+1	دروازہ	دروازہ	NOUN	NN	Case=Nom|Gender=Masc|Number=Sing|Person=3	2	nsubj	_	_
+2	کھل	کھلنا	VERB	VM	Voice=Act	0	root	_	_
+3	گیا	جانا	AUX	VAUX	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part	2	aux	_	_
+4	.	.	PUNCT	SYM	_	2	punct	_	SpaceAfter=No
+
+"
+0000007:090	0000007	090	the	AT	DET	Z5	All the children laughed at me.	تمام بچے مجھ پر ہنسے۔	∅	URDU_ZERO_REALISATION_FUNCTION_WORD	The contextual Urdu translation expresses definiteness without a standalone definite-article token. The nearby SimAlign-linked noun is preserved as raw alignment evidence but is not accepted as the Urdu target.	"{""inter"": [[0, 0], [2, 1], [6, 4]], ""itermax"": [[0, 0], [1, 1], [2, 1], [3, 4], [6, 4]], ""mwmf"": [[0, 0], [1, 1], [2, 1], [3, 4], [4, 3], [5, 2], [6, 4]]}"	"# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = urdu-udtb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = تمام بچے مجھ پر ہنسے ۔
+1	تمام	تمام	DET	QF	PronType=Ind	2	det	_	_
+2	بچے	بچہ	NOUN	NN	Case=Nom|Gender=Masc|Number=Plur|Person=3	5	nsubj	_	_
+3	مجھ	مجھ	PRON	PRP	Case=Acc|PronType=Prs	5	obl	_	_
+4	پر	پر	ADP	PSP	AdpType=Post	3	case	_	_
+5	ہنسے	ہنسنا	VERB	VM	Number=Sing|Person=3|Voice=Act	0	root	_	_
+6	۔	۔	PUNCT	SYM	_	5	punct	_	SpaceAfter=No
+
+"
+0000007:190	0000007	190	the	AT	DET	Z5	The weather changed overnight.	رات بھر موسم بدل گیا.	∅	URDU_ZERO_REALISATION_FUNCTION_WORD	The contextual Urdu translation expresses definiteness without a standalone definite-article token. The nearby SimAlign-linked noun is preserved as raw alignment evidence but is not accepted as the Urdu target.	"{""inter"": [[1, 2], [2, 4], [4, 4]], ""itermax"": [[0, 0], [1, 2], [2, 4], [3, 1], [3, 3], [4, 4]], ""mwmf"": [[0, 0], [1, 2], [2, 4], [3, 1], [3, 3], [4, 4]]}"	"# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = urdu-udtb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = رات بھر موسم بدل گیا .
+1	رات	رات	NOUN	NN	Case=Acc|Gender=Fem|Number=Sing|Person=3	4	obl	_	_
+2	بھر	بھر	PART	RP	_	1	dep	_	_
+3	موسم	موسم	NOUN	NN	Case=Nom|Gender=Masc|Number=Sing|Person=3	4	nsubj	_	_
+4	بدل	بدلنا	VERB	VM	Voice=Act	0	root	_	_
+5	گیا	جانا	AUX	VAUX	Aspect=Perf|Gender=Masc|Number=Sing|VerbForm=Part	4	aux	_	_
+6	.	.	PUNCT	SYM	_	4	punct	_	SpaceAfter=No
+
+"
+0000007:220	0000007	220	the	AT	DET	Z5	The sun shines.	سورج چمکتا ہے.	∅	URDU_ZERO_REALISATION_FUNCTION_WORD	The contextual Urdu translation expresses definiteness without a standalone definite-article token. The nearby SimAlign-linked noun is preserved as raw alignment evidence but is not accepted as the Urdu target.	"{""inter"": [[0, 0], [1, 0], [2, 1], [2, 2], [3, 2]], ""itermax"": [[0, 0], [1, 0], [2, 1], [2, 2], [3, 2]], ""mwmf"": [[0, 0], [1, 0], [2, 1], [2, 2], [3, 2]]}"	"# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe
+# udpipe_model = urdu-udtb-ud-2.17-251125
+# udpipe_model_licence = CC BY-NC-SA
+# newdoc
+# newpar
+# sent_id = 1
+# text = سورج چمکتا ہے .
+1	سورج	سورج	NOUN	NN	Case=Nom|Gender=Masc|Number=Sing|Person=3	2	nsubj	_	_
+2	چمکتا	چمکنا	VERB	VM	Aspect=Imp|Gender=Masc|Number=Sing|VerbForm=Part|Voice=Act	0	root	_	_
+3	ہے	ہے	AUX	VAUX	Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin	2	aux	_	_
+4	.	.	PUNCT	SYM	_	2	punct	_	SpaceAfter=No
+
+"

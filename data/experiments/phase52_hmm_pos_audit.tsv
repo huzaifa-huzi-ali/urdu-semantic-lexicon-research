@@ -1,0 +1,241 @@
+document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	english_usas_tags	nllb_urdu_candidate	projected_cle_urdu_pos	source_group	exclusion_reason	synthetic_urdu_sentence	target_occurrence_count	sentence_source	qwen_raw_response	qwen_generation_attempts	target_validation_reason	hmm_provider	hmm_tagset	raw_hmm_output	observed_tokens_and_tags	observed_hmm_pos	observed_broad_pos	broad_pos_comparison	phase52_status	notes
+0000003	040	release	VVI	VERB	A1.7- A9-	رہائی	VBI	CONTENT		"ں
+رہائیں گھر میں جارہے ہیں"	0	PHASE52_QWEN_REGENERATED	"ں
+رہائیں گھر میں جارہے ہیں"	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000003	060	new	JJ	ADJ	T3-	نیا	JJ	CONTENT		نیا چھوٹا ہے۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"نیا	JJ
+چھوٹا	JJ
+ہے۔	PU"	"[{""surface"": ""نیا"", ""tag"": ""JJ"", ""index"": 0}, {""surface"": ""چھوٹا"", ""tag"": ""JJ"", ""index"": 1}, {""surface"": ""ہے۔"", ""tag"": ""PU"", ""index"": 2}]"	JJ	ADJ	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000003	080	model	NN1	NOUN	O2/A5.4- A4.1 X4.2 A5.1+++ C1/S2mf B5/I3.2/S2mf	ماڈل	NN	CONTENT		ماڈل کی مدت کے بعد اس کے ساتھ ہمارا تجارت نشان دیگریں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"ماڈل	NNP
+کی	PSP
+مدت	NN
+کے	PSP
+بعد	NN
+اس	PDM
+کے	PSP
+ساتھ	NN
+ہمارا	PRS
+تجارت	NN
+نشان	NN
+دیگریں۔	PU"	"[{""surface"": ""ماڈل"", ""tag"": ""NNP"", ""index"": 0}, {""surface"": ""کی"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""مدت"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""بعد"", ""tag"": ""NN"", ""index"": 4}, {""surface"": ""اس"", ""tag"": ""PDM"", ""index"": 5}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 6}, {""surface"": ""ساتھ"", ""tag"": ""NN"", ""index"": 7}, {""surface"": ""ہمارا"", ""tag"": ""PRS"", ""index"": 8}, {""surface"": ""تجارت"", ""tag"": ""NN"", ""index"": 9}, {""surface"": ""نشان"", ""tag"": ""NN"", ""index"": 10}, {""surface"": ""دیگریں۔"", ""tag"": ""PU"", ""index"": 11}]"	NNP	PROPN	MISMATCH	SYNTHETIC_CONTEXT_POS_MISMATCH	
+0000003	100	Astra	NP1	PROPN	Z3	آسٹر	NNP	CONTENT		یلیا کے ساتھ ایک جامعہ شروع کردیا گ	0	PHASE52_QWEN_REGENERATED	یلیا کے ساتھ ایک جامعہ شروع کردیا گ	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000003	130	safety	NN1	NOUN	A15+	حفاظت	NN	CONTENT		" کے لیے اس کا استعمال نہ کریں
+
+اس کا استعمال ن"	0	PHASE52_QWEN_REGENERATED	" کے لیے اس کا استعمال نہ کریں
+
+اس کا استعمال ن"	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000003	140	concerns	NN2	NOUN	E6- I2.1	خدشات	NN	CONTENT		خدشات کے لیے ایک نیا سرگرمی جنتی ہوں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"خدشات	NN
+کے	PSP
+لیے	PSP
+ایک	CD
+نیا	JJ
+سرگرمی	NN
+جنتی	INJ
+ہوں۔	PU"	"[{""surface"": ""خدشات"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""لیے"", ""tag"": ""PSP"", ""index"": 2}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 3}, {""surface"": ""نیا"", ""tag"": ""JJ"", ""index"": 4}, {""surface"": ""سرگرمی"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""جنتی"", ""tag"": ""INJ"", ""index"": 6}, {""surface"": ""ہوں۔"", ""tag"": ""PU"", ""index"": 7}]"				HMM_TAGSET_REVIEW	
+0000003	190	Tuesday	NPD1	PROPN	T1.3	منگل	NNP	CONTENT		منگل کے نام سے ایک کتاب تحریر کردیں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"منگل	NNP
+کے	PSP
+نام	NN
+سے	PSP
+ایک	CD
+کتاب	NN
+تحریر	NN
+کردیں۔	PU"	"[{""surface"": ""منگل"", ""tag"": ""NNP"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""نام"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""سے"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 4}, {""surface"": ""کتاب"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""تحریر"", ""tag"": ""NN"", ""index"": 6}, {""surface"": ""کردیں۔"", ""tag"": ""PU"", ""index"": 7}]"	NNP	PROPN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	030	system	NN1	NOUN	X4.2 O3 M3 M4 Q1.3 Y2 B1 N2 G1.1c	نظام	NN	CONTENT		نظام کے لیے ایک جدید سیستم بنائیں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"نظام	NN
+کے	PSP
+لیے	PSP
+ایک	CD
+جدید	JJ
+سیستم	NN
+بنائیں۔	PU"	"[{""surface"": ""نظام"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""لیے"", ""tag"": ""PSP"", ""index"": 2}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 3}, {""surface"": ""جدید"", ""tag"": ""JJ"", ""index"": 4}, {""surface"": ""سیستم"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""بنائیں۔"", ""tag"": ""PU"", ""index"": 6}]"	NN	NOUN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	060	tasks	NN2	NOUN	A1.1.1 P1	کام	NN	CONTENT		کام کے لیے ایک مہمان بنائیں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"کام	NN
+کے	PSP
+لیے	PSP
+ایک	CD
+مہمان	JJ
+بنائیں۔	PU"	"[{""surface"": ""کام"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""لیے"", ""tag"": ""PSP"", ""index"": 2}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 3}, {""surface"": ""مہمان"", ""tag"": ""JJ"", ""index"": 4}, {""surface"": ""بنائیں۔"", ""tag"": ""PU"", ""index"": 5}]"	NN	NOUN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	080	browsing	VVG	VERB	X2.4	براؤزنگ	VBI	CONTENT		براؤزنگ کے بعد یہ کسی بھی کار کر سکتا ہے۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"براؤزنگ	NNP
+کے	PSP
+بعد	NN
+یہ	PRP
+کسی	PDM
+بھی	PRT
+کار	NN
+کر	VBF
+سکتا	AUXM
+ہے۔	PU"	"[{""surface"": ""براؤزنگ"", ""tag"": ""NNP"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""بعد"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""یہ"", ""tag"": ""PRP"", ""index"": 3}, {""surface"": ""کسی"", ""tag"": ""PDM"", ""index"": 4}, {""surface"": ""بھی"", ""tag"": ""PRT"", ""index"": 5}, {""surface"": ""کار"", ""tag"": ""NN"", ""index"": 6}, {""surface"": ""کر"", ""tag"": ""VBF"", ""index"": 7}, {""surface"": ""سکتا"", ""tag"": ""AUXM"", ""index"": 8}, {""surface"": ""ہے۔"", ""tag"": ""PU"", ""index"": 9}]"	NNP	PROPN	MISMATCH	SYNTHETIC_CONTEXT_POS_MISMATCH	
+0000007	100	web	NN1	NOUN	Y2 L2 O2	ویب	NN	CONTENT		ویب کے متعلق کسی موضوع پر بحث کرنا سخت ہے۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"ویب	NN
+کے	PSP
+متعلق	RB
+کسی	PDM
+موضوع	NN
+پر	PSP
+بحث	NN
+کرنا	VBI
+سخت	AUXA
+ہے۔	PU"	"[{""surface"": ""ویب"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""متعلق"", ""tag"": ""RB"", ""index"": 2}, {""surface"": ""کسی"", ""tag"": ""PDM"", ""index"": 3}, {""surface"": ""موضوع"", ""tag"": ""NN"", ""index"": 4}, {""surface"": ""پر"", ""tag"": ""PSP"", ""index"": 5}, {""surface"": ""بحث"", ""tag"": ""NN"", ""index"": 6}, {""surface"": ""کرنا"", ""tag"": ""VBI"", ""index"": 7}, {""surface"": ""سخت"", ""tag"": ""AUXA"", ""index"": 8}, {""surface"": ""ہے۔"", ""tag"": ""PU"", ""index"": 9}]"	NN	NOUN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	170	quite	RR@	ADV	A13.5 A13.6 A13.2	بہت	RB	CONTENT		" سی خوب رہنما کار کریں۔
+بہت سی خوب ر"	1	PHASE52_QWEN_REGENERATED	" سی خوب رہنما کار کریں۔
+بہت سی خوب ر"	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"سی	NN
+خوب	JJ
+رہنما	NN
+کار	NN
+کریں۔	NNP
+بہت	Q
+سی	PRT
+خوب	JJ
+ر	PU"	"[{""surface"": ""سی"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""خوب"", ""tag"": ""JJ"", ""index"": 1}, {""surface"": ""رہنما"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""کار"", ""tag"": ""NN"", ""index"": 3}, {""surface"": ""کریں۔"", ""tag"": ""NNP"", ""index"": 4}, {""surface"": ""بہت"", ""tag"": ""Q"", ""index"": 5}, {""surface"": ""سی"", ""tag"": ""PRT"", ""index"": 6}, {""surface"": ""خوب"", ""tag"": ""JJ"", ""index"": 7}, {""surface"": ""ر"", ""tag"": ""PU"", ""index"": 8}]"	Q	NUM	MISMATCH	SYNTHETIC_CONTEXT_POS_MISMATCH	
+0000007	180	meet	VVI	VERB	S3.1 M6 A1.1.1 X9.2+ A6.1+	ملنا	VBI	CONTENT		" چاہتے ہیں
+ملنا چاہتے ہیں ج"	1	PHASE52_QWEN_REGENERATED	" چاہتے ہیں
+ملنا چاہتے ہیں ج"	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"چاہتے	VBF
+ہیں	VBF
+ملنا	VBF
+چاہتے	AUXM
+ہیں	AUXT
+ج	PU"	"[{""surface"": ""چاہتے"", ""tag"": ""VBF"", ""index"": 0}, {""surface"": ""ہیں"", ""tag"": ""VBF"", ""index"": 1}, {""surface"": ""ملنا"", ""tag"": ""VBF"", ""index"": 2}, {""surface"": ""چاہتے"", ""tag"": ""AUXM"", ""index"": 3}, {""surface"": ""ہیں"", ""tag"": ""AUXT"", ""index"": 4}, {""surface"": ""ج"", ""tag"": ""PU"", ""index"": 5}]"	VBF	VERB	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	200	bar	NN1	NOUN	F2/H1c F2/H2 F2/H5 O2 O4.4 S8- G2.1c K2	بار	NN	CONTENT		میں بار پانی دے رہا ہوں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"میں	PSP
+بار	NN
+پانی	NN
+دے	VBF
+رہا	AUXP
+ہوں۔	PU"	"[{""surface"": ""میں"", ""tag"": ""PSP"", ""index"": 0}, {""surface"": ""بار"", ""tag"": ""NN"", ""index"": 1}, {""surface"": ""پانی"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""دے"", ""tag"": ""VBF"", ""index"": 3}, {""surface"": ""رہا"", ""tag"": ""AUXP"", ""index"": 4}, {""surface"": ""ہوں۔"", ""tag"": ""PU"", ""index"": 5}]"	NN	NOUN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	230	company	NN1	NOUN	I2.1/S5+c S5+c G3/S5+c S3.1 K4/S5+c	کمپنی	NN	CONTENT		کمپنی کے اہل سے بات کرنا ممکن نہیں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"کمپنی	NN
+کے	PSP
+اہل	NN
+سے	PSP
+بات	NN
+کرنا	VBI
+ممکن	AUXA
+نہیں۔	PU"	"[{""surface"": ""کمپنی"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""اہل"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""سے"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""بات"", ""tag"": ""NN"", ""index"": 4}, {""surface"": ""کرنا"", ""tag"": ""VBI"", ""index"": 5}, {""surface"": ""ممکن"", ""tag"": ""AUXA"", ""index"": 6}, {""surface"": ""نہیں۔"", ""tag"": ""PU"", ""index"": 7}]"	NN	NOUN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	240	standards	NN2	NOUN	A5.1 G2.2 Q1.1 O2@	معیارات	NN	CONTENT		معیارات کے لئے ایک سامان بنائیں	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"معیارات	NNP
+کے	PSP
+لئے	PSP
+ایک	CD
+سامان	NN
+بنائیں	PU"	"[{""surface"": ""معیارات"", ""tag"": ""NNP"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""لئے"", ""tag"": ""PSP"", ""index"": 2}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 3}, {""surface"": ""سامان"", ""tag"": ""NN"", ""index"": 4}, {""surface"": ""بنائیں"", ""tag"": ""PU"", ""index"": 5}]"	NNP	PROPN	MISMATCH	SYNTHETIC_CONTEXT_POS_MISMATCH	
+0000007	250	Saachi	NP1	PROPN	Z1mf[i3.2.1 Z3c[i3.2.1	ساچی	NNP	CONTENT		ساچی کے نام سے ایک شخص کا ذکر کرتے ہوئے میں آئیں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"ساچی	NNP
+کے	PSP
+نام	NN
+سے	PSP
+ایک	CD
+شخص	NN
+کا	PSP
+ذکر	NN
+کرتے	VBF
+ہوئے	AUXA
+میں	PSP
+آئیں۔	NN"	"[{""surface"": ""ساچی"", ""tag"": ""NNP"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""نام"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""سے"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 4}, {""surface"": ""شخص"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""کا"", ""tag"": ""PSP"", ""index"": 6}, {""surface"": ""ذکر"", ""tag"": ""NN"", ""index"": 7}, {""surface"": ""کرتے"", ""tag"": ""VBF"", ""index"": 8}, {""surface"": ""ہوئے"", ""tag"": ""AUXA"", ""index"": 9}, {""surface"": ""میں"", ""tag"": ""PSP"", ""index"": 10}, {""surface"": ""آئیں۔"", ""tag"": ""NN"", ""index"": 11}]"	NNP	PROPN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	260	Jain	NP1	PROPN	Z1mf[i3.2.2 Z3c[i3.2.2	جین	NNP	CONTENT		جین کے نام سے ایک شخص کا ذکر کردیں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"جین	NN
+کے	PSP
+نام	NN
+سے	PSP
+ایک	CD
+شخص	NN
+کا	PSP
+ذکر	NN
+کردیں۔	PU"	"[{""surface"": ""جین"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""نام"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""سے"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 4}, {""surface"": ""شخص"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""کا"", ""tag"": ""PSP"", ""index"": 6}, {""surface"": ""ذکر"", ""tag"": ""NN"", ""index"": 7}, {""surface"": ""کردیں۔"", ""tag"": ""PU"", ""index"": 8}]"	NN	NOUN	MISMATCH	SYNTHETIC_CONTEXT_POS_MISMATCH	
+0000007	270	head	NN1	NOUN	B1 S7.1+/S2mf P1/S2mf X1 M6 A4.1 S2mf F2 H5/M4%	سر	NN	CONTENT		سر کے طور پر ایک نفر نظر ہوا۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"سر	NN
+کے	PSP
+طور	NN
+پر	PSP
+ایک	CD
+نفر	NN
+نظر	NN
+ہوا۔	PU"	"[{""surface"": ""سر"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""طور"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""پر"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 4}, {""surface"": ""نفر"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""نظر"", ""tag"": ""NN"", ""index"": 6}, {""surface"": ""ہوا۔"", ""tag"": ""PU"", ""index"": 7}]"	NN	NOUN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	290	safety	NN1	NOUN	A15+	حفاظت	NN	CONTENT		" کے لیے اس کا استعمال نہ کریں
+
+اس کا استعمال ن"	0	PHASE52_QWEN_REGENERATED	" کے لیے اس کا استعمال نہ کریں
+
+اس کا استعمال ن"	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000007	300	systems	NN2	NOUN	X4.2 O3 M3 M4 Q1.3 Y2 B1 N2	نظام	NN	CONTENT		نظام کے لیے ایک جدید سیستم بنائیں۔	1					peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"نظام	NN
+کے	PSP
+لیے	PSP
+ایک	CD
+جدید	JJ
+سیستم	NN
+بنائیں۔	PU"	"[{""surface"": ""نظام"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""لیے"", ""tag"": ""PSP"", ""index"": 2}, {""surface"": ""ایک"", ""tag"": ""CD"", ""index"": 3}, {""surface"": ""جدید"", ""tag"": ""JJ"", ""index"": 4}, {""surface"": ""سیستم"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""بنائیں۔"", ""tag"": ""PU"", ""index"": 6}]"	NN	NOUN	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	330	said	VVD	VERB	Q2.1	کہا	VBI	CONTENT		"ں میں گھر میں ہوں اس وقت سے
+
+کہا"	1	PHASE52_QWEN_REGENERATED	"ں میں گھر میں ہوں اس وقت سے
+
+کہا"	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"ں	NN
+میں	PSP
+گھر	NN
+میں	PSP
+ہوں	VBF
+اس	PDM
+وقت	NN
+سے	PSP
+کہا	PU"	"[{""surface"": ""ں"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""میں"", ""tag"": ""PSP"", ""index"": 1}, {""surface"": ""گھر"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""میں"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""ہوں"", ""tag"": ""VBF"", ""index"": 4}, {""surface"": ""اس"", ""tag"": ""PDM"", ""index"": 5}, {""surface"": ""وقت"", ""tag"": ""NN"", ""index"": 6}, {""surface"": ""سے"", ""tag"": ""PSP"", ""index"": 7}, {""surface"": ""کہا"", ""tag"": ""PU"", ""index"": 8}]"	PU	OTHER	MISMATCH	SYNTHETIC_CONTEXT_POS_MISMATCH	
+0000003	020	will	VM	AUX	T1.1.3	ہونگے	AUXM	FUNCTION		"
+یہ بات ہونگے جس میں آدمیوں کا دوران"	1	PHASE52_QWEN_REGENERATED	"
+یہ بات ہونگے جس میں آدمیوں کا دوران"	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"یہ	PDM
+بات	NN
+ہونگے	NN
+جس	PRD
+میں	PSP
+آدمیوں	NN
+کا	PSP
+دوران	PU"	"[{""surface"": ""یہ"", ""tag"": ""PDM"", ""index"": 0}, {""surface"": ""بات"", ""tag"": ""NN"", ""index"": 1}, {""surface"": ""ہونگے"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""جس"", ""tag"": ""PRD"", ""index"": 3}, {""surface"": ""میں"", ""tag"": ""PSP"", ""index"": 4}, {""surface"": ""آدمیوں"", ""tag"": ""NN"", ""index"": 5}, {""surface"": ""کا"", ""tag"": ""PSP"", ""index"": 6}, {""surface"": ""دوران"", ""tag"": ""PU"", ""index"": 7}]"	NN	NOUN	MISMATCH	SYNTHETIC_CONTEXT_POS_MISMATCH	
+0000003	030	not	XX	PART	Z6	نہیں	PRT	FUNCTION		" ہے
+نہیں ہے کیا تو خوش بنے گیں "	1	PHASE52_QWEN_REGENERATED	" ہے
+نہیں ہے کیا تو خوش بنے گیں "	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"ہے	PU
+نہیں	NEG
+ہے	VBF
+کیا	VBF
+تو	SC
+خوش	JJ
+بنے	VBF
+گیں	PU"	"[{""surface"": ""ہے"", ""tag"": ""PU"", ""index"": 0}, {""surface"": ""نہیں"", ""tag"": ""NEG"", ""index"": 1}, {""surface"": ""ہے"", ""tag"": ""VBF"", ""index"": 2}, {""surface"": ""کیا"", ""tag"": ""VBF"", ""index"": 3}, {""surface"": ""تو"", ""tag"": ""SC"", ""index"": 4}, {""surface"": ""خوش"", ""tag"": ""JJ"", ""index"": 5}, {""surface"": ""بنے"", ""tag"": ""VBF"", ""index"": 6}, {""surface"": ""گیں"", ""tag"": ""PU"", ""index"": 7}]"	NEG	PART	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000003	110	due	II21	ADP	A2.2[i1.2.1	ادائگی	PSP	FUNCTION		" کا نام چیز ہے ادائگی
+ادائگی کا نام"	2	PHASE52_QWEN_REGENERATED	" کا نام چیز ہے ادائگی
+ادائگی کا نام"	2	TARGET_COUNT_2	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000003	180	on	II	ADP	Z5	پر	PSP	FUNCTION		یشانی کا نتیجہ ہے کہ اسے میرے سات	0	PHASE52_QWEN_REGENERATED	یشانی کا نتیجہ ہے کہ اسے میرے سات	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000007	070	like	II	ADP	Z5	جیسے	PSP	FUNCTION		" کہ
+یہ بات بھی حقیقت کی نتیجہ ہے ج"	0	PHASE52_QWEN_REGENERATED	" کہ
+یہ بات بھی حقیقت کی نتیجہ ہے ج"	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000007	110	and	CC	CONJ	Z5	اور	CC	FUNCTION		 خاندانی تعلقات کو نسلی تعلقات سے مقایسه کریں	0	PHASE52_QWEN_REGENERATED	 خاندانی تعلقات کو نسلی تعلقات سے مقایسه کریں	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000007	150	itself	PPX1	PRON	S5-[i2.2.2 Z8	خود	PRP	FUNCTION		کشی کا مجموعہ ہے جس میں انسانیت نہ 	0	PHASE52_QWEN_REGENERATED	کشی کا مجموعہ ہے جس میں انسانیت نہ 	2	TARGET_COUNT_0	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr						TARGET_OCCURRENCE_INVALID	
+0000007	161	n't	XX	PART	Z6	نہیں	PRT	FUNCTION		" ہے
+نہیں ہے کیا تو خوش بنے گیں "	1	PHASE52_QWEN_REGENERATED	" ہے
+نہیں ہے کیا تو خوش بنے گیں "	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"ہے	PU
+نہیں	NEG
+ہے	VBF
+کیا	VBF
+تو	SC
+خوش	JJ
+بنے	VBF
+گیں	PU"	"[{""surface"": ""ہے"", ""tag"": ""PU"", ""index"": 0}, {""surface"": ""نہیں"", ""tag"": ""NEG"", ""index"": 1}, {""surface"": ""ہے"", ""tag"": ""VBF"", ""index"": 2}, {""surface"": ""کیا"", ""tag"": ""VBF"", ""index"": 3}, {""surface"": ""تو"", ""tag"": ""SC"", ""index"": 4}, {""surface"": ""خوش"", ""tag"": ""JJ"", ""index"": 5}, {""surface"": ""بنے"", ""tag"": ""VBF"", ""index"": 6}, {""surface"": ""گیں"", ""tag"": ""PU"", ""index"": 7}]"	NEG	PART	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	210	of	IO	ADP	Z5	کے	PSP	FUNCTION		" خلاف
+یہ بات کے خلاف بھی نہیں ہے جس م"	1	PHASE52_QWEN_REGENERATED	" خلاف
+یہ بات کے خلاف بھی نہیں ہے جس م"	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"خلاف	JJ
+یہ	PDM
+بات	NN
+کے	PSP
+خلاف	JJ
+بھی	PRT
+نہیں	NEG
+ہے	VBF
+جس	PRD
+م	NN"	"[{""surface"": ""خلاف"", ""tag"": ""JJ"", ""index"": 0}, {""surface"": ""یہ"", ""tag"": ""PDM"", ""index"": 1}, {""surface"": ""بات"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""خلاف"", ""tag"": ""JJ"", ""index"": 4}, {""surface"": ""بھی"", ""tag"": ""PRT"", ""index"": 5}, {""surface"": ""نہیں"", ""tag"": ""NEG"", ""index"": 6}, {""surface"": ""ہے"", ""tag"": ""VBF"", ""index"": 7}, {""surface"": ""جس"", ""tag"": ""PRD"", ""index"": 8}, {""surface"": ""م"", ""tag"": ""NN"", ""index"": 9}]"	PSP	ADP	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	280	of	IO	ADP	Z5	کے	PSP	FUNCTION		" خلاف
+یہ بات کے خلاف بھی نہیں ہے جس م"	1	PHASE52_QWEN_REGENERATED	" خلاف
+یہ بات کے خلاف بھی نہیں ہے جس م"	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"خلاف	JJ
+یہ	PDM
+بات	NN
+کے	PSP
+خلاف	JJ
+بھی	PRT
+نہیں	NEG
+ہے	VBF
+جس	PRD
+م	NN"	"[{""surface"": ""خلاف"", ""tag"": ""JJ"", ""index"": 0}, {""surface"": ""یہ"", ""tag"": ""PDM"", ""index"": 1}, {""surface"": ""بات"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""کے"", ""tag"": ""PSP"", ""index"": 3}, {""surface"": ""خلاف"", ""tag"": ""JJ"", ""index"": 4}, {""surface"": ""بھی"", ""tag"": ""PRT"", ""index"": 5}, {""surface"": ""نہیں"", ""tag"": ""NEG"", ""index"": 6}, {""surface"": ""ہے"", ""tag"": ""VBF"", ""index"": 7}, {""surface"": ""جس"", ""tag"": ""PRD"", ""index"": 8}, {""surface"": ""م"", ""tag"": ""NN"", ""index"": 9}]"	PSP	ADP	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	
+0000007	310	at	II	ADP	Z5	میں	PSP	FUNCTION		" نے اپنی کتاب دیا ہے۔
+میں نے کتاب د"	1	PHASE52_QWEN_REGENERATED	" نے اپنی کتاب دیا ہے۔
+میں نے کتاب د"	1	EXACTLY_ONCE	peermohtaram_urdu_pos_tagger	,APNA,AUXA,AUXM,AUXP,AUXT,AUXT ,CC,CD,FF,FR,INJ,JJ,NEG,NN,NNP,OD,PDM,PRD,PRE,PRF,PRP,PRR,PRS,PRT,PSP,PSP ,PU,Q,QM,RB,SC,SCK,SCP,SYM,VALA,VBF,VBF ,VBI,index,pjak_uk,tests,trackr	"نے	NN
+اپنی	APNA
+کتاب	NN
+دیا	VBF
+ہے۔	NNP
+میں	PSP
+نے	PSP
+کتاب	NN
+د	PU"	"[{""surface"": ""نے"", ""tag"": ""NN"", ""index"": 0}, {""surface"": ""اپنی"", ""tag"": ""APNA"", ""index"": 1}, {""surface"": ""کتاب"", ""tag"": ""NN"", ""index"": 2}, {""surface"": ""دیا"", ""tag"": ""VBF"", ""index"": 3}, {""surface"": ""ہے۔"", ""tag"": ""NNP"", ""index"": 4}, {""surface"": ""میں"", ""tag"": ""PSP"", ""index"": 5}, {""surface"": ""نے"", ""tag"": ""PSP"", ""index"": 6}, {""surface"": ""کتاب"", ""tag"": ""NN"", ""index"": 7}, {""surface"": ""د"", ""tag"": ""PU"", ""index"": 8}]"	PSP	ADP	COMPATIBLE	SYNTHETIC_CONTEXT_POS_SUPPORTED	

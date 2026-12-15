@@ -1,0 +1,20 @@
+{
+  "schema": "phase5_synthetic_context_pos_v2",
+  "input": "outputs/phase41_consensus_projected_semantic_lexicon.txt",
+  "trace_metadata_input": "data/experiments/phase31_candidate_selection.tsv",
+  "sentence_generator": {
+  "enabled": true,
+  "provider_id": "local_qwen25_instruction",
+  "model_path": ".hf_models/Qwen/Qwen2.5-3B-Instruct",
+  "local_files_only": true,
+  "do_sample": false,
+  "max_new_tokens": 96
+},
+  "cle_pos_tagger": {
+    "enabled": false, 
+    "provider_id": "cle_external_adapter", 
+    "expected_tagset": "CLE_URDU_POS_0.3",
+    "command": "", 
+    "timeout_seconds": 30
+  }
+}

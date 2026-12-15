@@ -1,0 +1,31 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v2_2_browsing_resolution",
+  "run_timestamp_utc": "2026-10-20T03:42:56Z",
+  "source_count": 33,
+  "raw_audit_status_counts": {
+    "CONTEXTUAL_UDPIPE_POS_SUPPORTED_PROJECTED_ENGLISH_USAS_LABELS": 30,
+    "CONTEXTUAL_URDU_MWE_REVIEW": 1,
+    "REVIEWER_MARKED_URDU_MWE": 2
+  },
+  "support_reporting_counts": {
+    "AUTOMATIC_CONTEXTUAL_POS_SUPPORTED": 29,
+    "CONTROLLED_CANONICAL_LEMMA_POS_SUPPORTED": 1,
+    "TOTAL_SUPPORTED_SINGLE_TOKEN_RECORDS": 30,
+    "RETAINED_URDU_MWE_RECORDS": 3,
+    "UNRESOLVED_REVIEW_RECORDS": 0,
+    "SOURCE_RECORD_TOTAL": 33
+  },
+  "browsing_attempt_count": 5,
+  "browsing_raw_audit_status": "CONTEXTUAL_URDU_MWE_REVIEW",
+  "browsing_final_reporting_status": "CONTEXTUAL_URDU_MWE_RETAINED",
+  "browsing_retention_reason": "Five controlled NLLB contexts consistently produced a borrowing-plus-کرنا construction. This is sufficient operational evidence to retain the phrase; no single lemma was forced.",
+  "review_queue_display_category": "NON_ACTIONABLE_RETAINED_MWE_LOG",
+  "browsing_selected_context_id": "2674975",
+  "prior_v2_1_audit": "data/experiments/final_contextual_single_urdu_lemma_v2_1_audit.tsv",
+  "prior_v2_1_audit_sha256": "48d7d82cd27a1d26bafc10d71b2471df0910b48e7e5347a9c5994833f70e36b5",
+  "prior_v2_1_lexicon_sha256": "03ddcff93d79653d4b5e14742bda0a447f4e6782821357f7fc79138e5159e914",
+  "rerun_source_ids": [
+    "0000007:080"
+  ],
+  "hmm_used_as_final_authority": false
+}

@@ -1,0 +1,11 @@
+NN
+ADJ
+ADV
+VB
+AA
+TA
+Q
+CA
+OR
+U
+DATE

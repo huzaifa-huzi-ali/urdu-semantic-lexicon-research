@@ -1,0 +1,37 @@
+{
+  "schema": "english_c7_to_projected_cle_pos_v1",
+  "references": [
+    "docs/resources/claws7_tagset.html",
+    "docs/resources/urdu_pos_tagset_0.3.pdf"
+  ],
+  "note": "Projected CLE codes are representative preliminary labels inherited from English C7 broad categories. They are not independently observed Urdu POS annotations.",
+  "c7_broad_rules": [
+    {"pattern": "NN*", "english_broad_pos": "NOUN"},
+    {"pattern": "NP*", "english_broad_pos": "PROPN"},
+    {"pattern": "VV*", "english_broad_pos": "VERB"},
+    {"pattern": "VM", "english_broad_pos": "AUX"},
+    {"pattern": "JJ*", "english_broad_pos": "ADJ"},
+    {"pattern": "RR*", "english_broad_pos": "ADV"},
+    {"pattern": "PP*, APP*", "english_broad_pos": "PRON"},
+    {"pattern": "AT*, DD*", "english_broad_pos": "DET"},
+    {"pattern": "II*, IO", "english_broad_pos": "ADP"},
+    {"pattern": "CC*", "english_broad_pos": "CONJ"},
+    {"pattern": "XX", "english_broad_pos": "PART"},
+    {"pattern": "other", "english_broad_pos": "OTHER"}
+  ],
+  "broad_projection": {
+    "NOUN": {"projected_cle_urdu_pos": "NN", "projected_urdu_broad_pos": "NOUN", "mapping_status": "COMPATIBLE", "final_eligible": true},
+    "PROPN": {"projected_cle_urdu_pos": "NNP", "projected_urdu_broad_pos": "PROPN", "mapping_status": "COMPATIBLE", "final_eligible": true},
+    "VERB": {"projected_cle_urdu_pos": "VBI", "projected_urdu_broad_pos": "VERB", "mapping_status": "COMPATIBLE", "final_eligible": true},
+    "AUX": {"projected_cle_urdu_pos": "AUXM", "projected_urdu_broad_pos": "AUX", "mapping_status": "COMPATIBLE", "final_eligible": false},
+    "ADJ": {"projected_cle_urdu_pos": "JJ", "projected_urdu_broad_pos": "ADJ", "mapping_status": "COMPATIBLE", "final_eligible": true},
+    "ADV": {"projected_cle_urdu_pos": "RB", "projected_urdu_broad_pos": "ADV", "mapping_status": "COMPATIBLE", "final_eligible": true},
+    "PRON": {"projected_cle_urdu_pos": "PRP", "projected_urdu_broad_pos": "PRON", "mapping_status": "COMPATIBLE", "final_eligible": false},
+    "ADP": {"projected_cle_urdu_pos": "PSP", "projected_urdu_broad_pos": "ADP", "mapping_status": "COMPATIBLE", "final_eligible": false},
+    "CONJ": {"projected_cle_urdu_pos": "CC", "projected_urdu_broad_pos": "CONJ", "mapping_status": "COMPATIBLE", "final_eligible": false},
+    "PART": {"projected_cle_urdu_pos": "PRT", "projected_urdu_broad_pos": "PART", "mapping_status": "COMPATIBLE", "final_eligible": false},
+    "DET": {"projected_cle_urdu_pos": "", "projected_urdu_broad_pos": "", "mapping_status": "REVIEW_REQUIRED", "final_eligible": false, "reason": "No safe one-to-one CLE determiner equivalent is projected."},
+    "NUM": {"projected_cle_urdu_pos": "", "projected_urdu_broad_pos": "", "mapping_status": "REVIEW_REQUIRED", "final_eligible": false, "reason": "No safe representative CLE code is projected for this English category."},
+    "OTHER": {"projected_cle_urdu_pos": "", "projected_urdu_broad_pos": "", "mapping_status": "REVIEW_REQUIRED", "final_eligible": false, "reason": "OTHER is a fallback category without a safe one-to-one CLE equivalent."}
+  }
+}

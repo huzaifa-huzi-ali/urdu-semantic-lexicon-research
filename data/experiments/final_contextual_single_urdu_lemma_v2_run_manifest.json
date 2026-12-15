@@ -1,0 +1,29 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v2",
+  "run_timestamp_utc": "2026-10-15T05:59:36Z",
+  "source_count": 33,
+  "supported_count": 27,
+  "status_counts": {
+    "CONTEXTUAL_UDPIPE_POS_SUPPORTED_PROJECTED_ENGLISH_USAS_LABELS": 27,
+    "PRECLASSIFIED_POSSIBLE_URDU_MWE": 4,
+    "REVIEWER_MARKED_URDU_MWE": 2
+  },
+  "evidence_type_counts": {
+    "strict_single_lemma_pos_supported": 23,
+    "approved_target_controlled_support": 1,
+    "temporal_name_compatibility_support": 1,
+    "negative_contraction_support": 1,
+    "function_word_constrained_alignment_support": 1,
+    "mwe": 6,
+    "true_pos_mismatch": 0,
+    "tagger_review": 0,
+    "alignment_review": 0
+  },
+  "prior_final_audit_preserved_at": "data/experiments/final_contextual_single_urdu_lemma_audit.tsv",
+  "prior_final_audit_sha256": "34a7628e191f373313a6178a1d0f5826590dff639070bca011ec7554956cfeec",
+  "udpipe_endpoint": "https://lindat.mff.cuni.cz/services/udpipe/api/process",
+  "udpipe_model_id": "urdu-udtb-ud-2.17-251125",
+  "udpipe_parser_requested": true,
+  "evidence_type": "OFFICIAL_UDPIPE2_HOSTED_CONTEXTUAL_POS_LEMMA_EVIDENCE",
+  "hmm_used_as_final_authority": false
+}

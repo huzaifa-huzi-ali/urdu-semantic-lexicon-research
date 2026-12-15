@@ -1,0 +1,27 @@
+document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	english_usas_tags	urdu_surface_candidate	normalized_urdu_candidate	projected_cle_urdu_pos	projected_urdu_broad_pos	projection_status	projected_usas_tags	notes
+0000003	020	will	VM	AUX	T1.1.3	ہونگے	ہونگے	AUXM	AUX	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	030	not	XX	PART	Z6	نہیں	نہیں	PRT	PART	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	050	its	APPGE	PRON	Z8	اس کا	اس کا	PRP	PRON	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	070	AI	NN1	NOUN	B3 Y2	AI	AI	NN	NOUN	LATIN_OR_UNTRANSLATED_OUTPUT		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	110	due	II21	ADP	A2.2[i1.2.1	ادائگی	ادائگی	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	120	to	II22	ADP	A2.2[i1.2.2 Z5	کرنے کے لئے	کرنے کے لئے	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	150	the	AT	DET	Z5	انگریزی	انگریزی			REVIEW_REQUIRED		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	170	confirmed	VVN	VERB	A7+ Q2.2 S9@	تصدیق شدہ	تصدیق شدہ	VBI	VERB	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000003	180	on	II	ADP	Z5	پر	پر	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	010	The	AT	DET	Z5	ان	ان			REVIEW_REQUIRED		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	020	AI	NN1	NOUN	B3 Y2	AI	AI	NN	NOUN	LATIN_OR_UNTRANSLATED_OUTPUT		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	040	which	DDQ	DET	Z8 Z5	جس میں	جس میں			REVIEW_REQUIRED		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	050	performs	VVZ	VERB	A1.1.1 K4 X9.2+	انجام دیتا ہے	انجام دیتا ہے	VBI	VERB	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	070	like	II	ADP	Z5	جیسے	جیسے	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	090	the	AT	DET	Z5	انگریزی	انگریزی			REVIEW_REQUIRED		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	110	and	CC	CONJ	Z5	اور	اور	CC	CONJ	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	120	using	VVG	VERB	A1.5.1 S7.1+	استعمال کرتے ہوئے	استعمال کرتے ہوئے	VBI	VERB	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	140	by	II	ADP	S5-[i2.2.1 Z5	کے ذریعے	کے ذریعے	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	150	itself	PPX1	PRON	S5-[i2.2.2 Z8	خود	خود	PRP	PRON	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	160	did	VDD	OTHER	Z5 A1.1.1 G2.2- X9.2+ E3- G2.1%	کیا	کیا			REVIEW_REQUIRED		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	161	n't	XX	PART	Z6	نہیں	نہیں	PRT	PART	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	190	the	AT	DET	Z5	انگریزی	انگریزی			REVIEW_REQUIRED		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	210	of	IO	ADP	Z5	کے	کے	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	220	the	AT	DET	Z5	انگریزی	انگریزی			REVIEW_REQUIRED		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	280	of	IO	ADP	Z5	کے	کے	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.
+0000007	310	at	II	ADP	Z5	میں	میں	PSP	ADP	GRAMMAR_DEPENDENT_REVIEW		Retained for grammar-dependent, unsafe-category, multiword, or output-quality review.

@@ -1,0 +1,72 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_all48_v1",
+  "run_timestamp_utc": "2026-10-20T04:56:19Z",
+  "original_source_records": 48,
+  "preserved_prior_records": 33,
+  "newly_processed_records": 15,
+  "partition_counts": {
+    "RETAINED_URDU_MWE_RESOURCE": 6,
+    "SUPPORTED_SINGLE_TOKEN_URDU_LEXICON": 37,
+    "URDU_ZERO_REALISATION_FUNCTION_WORDS": 5
+  },
+  "remaining_source_ids": [
+    "0000003:050",
+    "0000003:070",
+    "0000003:120",
+    "0000003:150",
+    "0000003:170",
+    "0000007:010",
+    "0000007:020",
+    "0000007:040",
+    "0000007:050",
+    "0000007:090",
+    "0000007:120",
+    "0000007:140",
+    "0000007:160",
+    "0000007:190",
+    "0000007:220"
+  ],
+  "input_policy": "Only original English source identity, lemma, C7 POS, and USAS tags were supplied to the 15-record run.",
+  "prior_33_audit_sha256_before_run": "1964b695134e6962e19f3cdab6946f032f0ab67537dfe377f8da05d810245199",
+  "models": {
+    "nllb": {
+      "enabled": true,
+      "model_name": "facebook/nllb-200-distilled-600M",
+      "local_model_path": ".hf_models/facebook/nllb-200-distilled-600M",
+      "local_files_only": true,
+      "source_language": "eng_Latn",
+      "target_language": "urd_Arab",
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 128
+    },
+    "simalign": {
+      "enabled": true,
+      "provider": "SimAlign",
+      "package_version": "0.4",
+      "model_id": "bert-base-multilingual-cased",
+      "canonical_model_id": "google-bert/bert-base-multilingual-cased",
+      "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+      "model": "bert",
+      "token_type": "bpe",
+      "matching_methods": "mai",
+      "selected_method": "mwmf",
+      "device": "cpu",
+      "layer": 8,
+      "local_files_only": true
+    },
+    "udpipe": {
+      "enabled": true,
+      "provider": "Official UFAL/LINDAT UDPipe 2 hosted REST service",
+      "evidence_type": "OFFICIAL_UDPIPE2_HOSTED_CONTEXTUAL_POS_LEMMA_EVIDENCE",
+      "service_base_url": "https://lindat.mff.cuni.cz/services/udpipe/api",
+      "models_endpoint": "https://lindat.mff.cuni.cz/services/udpipe/api/models",
+      "process_endpoint": "https://lindat.mff.cuni.cz/services/udpipe/api/process",
+      "model_id": "urdu-udtb-ud-2.17-251125",
+      "model_license": "CC-BY-NC-SA-4.0",
+      "hosted_service_only": true,
+      "timeout_seconds": 300,
+      "smoke_sentence": "یہ ماڈل مفید ہے۔"
+    }
+  }
+}

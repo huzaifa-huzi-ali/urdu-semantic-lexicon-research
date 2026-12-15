@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Urdu Semantic Lexicon Research Pipeline</title>
+  <link rel="stylesheet" href="assets/styles.css">
+  <link rel="stylesheet" href="assets/flow.css">
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="index.html">Urdu Semantic Lexicon Research</a><nav class="topnav"><a href="pipeline_architecture.html">Architecture</a><a href="#phases">Phase pages</a><a href="phase_06.html">Phase 6 Tatoeba contexts</a><a href="phase_06_1.html">Phase 6.1 SimAlign evaluation</a><a href="phase_06_2.html">Phase 6.2 reconciliation</a></nav></div></header>
+<main class="page">
+  <section class="hero">
+    <div class="eyebrow">Research documentation · local evidence</div>
+    <h1>Urdu Semantic Lexicon Research Pipeline</h1>
+    <p class="lede">This project investigates English-to-Urdu lexical candidates, POS evidence, semantic-label projection limits, and research auditability. English source records are isolated tokens; original English sentences are not reconstructed.</p>
+    <div class="notice"><strong>Evidence boundary.</strong> Translation outputs, POS observations, and semantic labels are distinct evidence types. Synthetic Urdu sentences are generated examples, never translations of original English contexts. English USAS labels remain English-origin projections unless independent Urdu semantic evidence is available.</div>
+  </section>
+  <section class="section"><h2>Pipeline progression</h2><div class="table-wrap flow-scroll"><div class="flow-row">
+    <div class="flow-node">English semantic lexicon</div><div class="flow-node">Phase 1 assessment</div><div class="flow-node">Phase 2 refinement / POS crosswalk</div><div class="flow-node">Phase 3 translation candidates</div><div class="flow-node">Phase 3.1 selection</div><div class="flow-node">Phase 4 / 4.1 consolidation</div><div class="flow-node">Phase 5 synthetic context</div><div class="flow-node">Phase 5.2 NLLB + Qwen + free HMM</div><div class="flow-node">Phase 5.3 curated UNLT lemma-POS</div><div class="flow-node">Phase 5.4 unified POS evidence</div><div class="flow-node">Phase 5.5 reviewed POS resolution</div><div class="flow-node">Phase 6 Tatoeba context + NLLB + HMM</div><div class="flow-node">Phase 6.1 Tatoeba English context + NLLB + SimAlign + HMM</div><div class="flow-node">Phase 6.2 read-only contextual candidate reconciliation</div>
+  </div></div><p class="architecture-note"><a href="pipeline_architecture.html">Open architecture details →</a> Phase 2 candidate-framework and Phase 3.5 artifacts were not identified as separate implementations. Phase 4 is documented as consolidation, not original-sentence alignment.</p></section>
+  <section id="phases" class="section"><h2>Phase pages</h2><div class="phase-nav">
+    <a href="phase_01.html">Phase 1</a><a href="phase_02.html">Phase 2</a><a href="phase_02_refinement.html">Phase 2 refinement</a><a href="phase_03.html">Phase 3</a><a href="phase_03_1.html">Phase 3.1</a><a href="phase_03_5.html">Phase 3.5 evidence gap</a><a href="phase_04.html">Phase 4</a><a href="phase_04_1.html">Phase 4.1</a><a href="phase_05.html">Phase 5</a><a href="phase_05_1.html">Phase 5.1</a><a href="phase_05_2.html">Phase 5.2</a><a href="phase_05_4.html">Phase 5.4</a><a href="phase_05_5.html">Phase 5.5</a><a href="phase_06.html">Phase 6</a><a href="phase_06_1.html">Phase 6.1 (SimAlign model loaded)</a><a href="phase_06_2.html">Phase 6.2 reconciliation</a>
+  </div><p>Phase 6 selects Tatoeba English sentences only when contextual English POS matches stored C7 broad POS, then translates the complete sentence with local NLLB and tags the Urdu output with the existing HMM. Phase 6.1 uses those selected English contexts and stored full-sentence NLLB translations with the now locally cached, offline SimAlign model; its original isolated candidate is historical comparison only.</p></section>
+  <section class="section"><h2>Interpretation</h2><p>Broad POS compatibility does not establish translation correctness or Urdu semantic equivalence. Tatoeba's paired Urdu sentence is retained as corpus context; the Phase 6 Urdu sentence is NLLB output and is not the corpus translation.</p></section>
+</main>
+<footer class="site-footer">Documentation summarizes preserved evidence and does not upgrade evidence status.</footer>
+</body>
+</html>

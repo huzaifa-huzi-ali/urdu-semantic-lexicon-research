@@ -1,0 +1,10 @@
+{
+  "schema": "phase51_unlt_tnt_evaluation_v1",
+  "phase5_audit_input": "data/experiments/phase5_synthetic_context_pos_audit.tsv",
+  "unlt_root": "tools/UNLT/UNLT",
+  "java_command": "java",
+  "tnt_executable": "",
+  "tnt_working_directory": "tools/UNLT/UNLT/Library_Projects/TNTTagger",
+  "timeout_seconds": 30,
+  "enabled": false
+}

@@ -1,0 +1,76 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v2_2_browsing_resolution",
+  "base_config": "config/final_contextual_single_urdu_lemma_config.json",
+  "v2_config": "config/final_contextual_single_urdu_lemma_config_v2.json",
+  "prior_v2_1_audit": "data/experiments/final_contextual_single_urdu_lemma_v2_1_audit.tsv",
+  "prior_v2_1_lexicon": "outputs/final_contextual_single_urdu_lemma_lexicon_v2_1.tsv",
+  "outputs": {
+    "audit": "data/experiments/final_contextual_single_urdu_lemma_v2_2_audit.tsv",
+    "review_queue": "data/experiments/final_contextual_single_urdu_lemma_v2_2_review_queue.tsv",
+    "strict_lexicon": "outputs/final_contextual_single_urdu_lemma_lexicon_v2_2.tsv",
+    "mwe_resource": "outputs/final_contextual_urdu_mwe_resource_v2_2.tsv",
+    "html_report": "outputs/reports/final_contextual_single_urdu_lemma_report_v2_2.html",
+    "run_manifest": "data/experiments/final_contextual_single_urdu_lemma_v2_2_run_manifest.json"
+  },
+  "browsing_control": {
+    "source_id": "0000007:080",
+    "decision": "APPROVE_SINGLE_LEMMA",
+    "approved_intended_english_usage": "casually looking through a shop or collection without buying or selecting anything",
+    "controlled_canonical_urdu_lemma": "دیکھنا",
+    "expected_urdu_broad_pos": "VERB",
+    "retired_context": "We're only browsing.",
+    "retired_context_reason": "NLLB produced the noun borrowing براؤزنگ; this context is historical evidence only.",
+    "candidates": [
+      {
+        "provider": "Tatoeba",
+        "id": "2674975",
+        "url": "https://tatoeba.org/en/sentences/show/2674975",
+        "license": "CC BY 2.0 FR",
+        "owner": "AlanF_US",
+        "sentence": "She's browsing through the calendar.",
+        "english_target_surface": "browsing",
+        "usage_match_reason": "Browsing means casually looking through a calendar as a collection, without selecting or buying."
+      },
+      {
+        "provider": "Tatoeba",
+        "id": "12028230",
+        "url": "https://tatoeba.org/en/sentences/show/12028230",
+        "license": "CC BY 2.0 FR",
+        "owner": "Amastan",
+        "sentence": "Janos was browsing through his photo album.",
+        "english_target_surface": "browsing",
+        "usage_match_reason": "Browsing means casually looking through a photo collection, without selecting or buying."
+      },
+      {
+        "provider": "User-approved controlled context",
+        "id": "USER_BROWSING_SHOP_001",
+        "url": "",
+        "license": "User-supplied research instruction",
+        "owner": "User",
+        "sentence": "They were browsing the shop.",
+        "english_target_surface": "browsing",
+        "usage_match_reason": "Browsing means casually looking around a shop without buying or selecting anything."
+      },
+      {
+        "provider": "User-approved controlled context",
+        "id": "USER_BROWSING_BOOKS_001",
+        "url": "",
+        "license": "User-supplied research instruction",
+        "owner": "User",
+        "sentence": "She was browsing the books.",
+        "english_target_surface": "browsing",
+        "usage_match_reason": "Browsing means casually looking through books without selecting or buying."
+      },
+      {
+        "provider": "User-approved controlled context",
+        "id": "USER_BROWSING_MARKET_001",
+        "url": "",
+        "license": "User-supplied research instruction",
+        "owner": "User",
+        "sentence": "We were browsing the market.",
+        "english_target_surface": "browsing",
+        "usage_match_reason": "Browsing means casually looking around a market without buying or selecting anything."
+      }
+    ]
+  }
+}

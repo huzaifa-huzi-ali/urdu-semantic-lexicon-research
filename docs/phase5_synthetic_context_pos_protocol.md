@@ -1,0 +1,13 @@
+# Phase 5 synthetic-context Urdu POS protocol
+
+Phase 5 is a prototype for testing POS-category compatibility in artificial Urdu context. Its lexical input is the 16 one-word records in `outputs/phase41_consensus_projected_semantic_lexicon.txt`; `data/experiments/phase31_candidate_selection.tsv` is trace metadata only. Every row must match exactly one `AGREED_SINGLE_WORD_CANDIDATE` on English lemma, C7 POS, selected Urdu candidate, and projected CLE POS. A non-exact match is `TRACEABILITY_JOIN_FAILED` and cannot receive support. It does not reconstruct English sentences: the English source is isolated token data, and an Urdu sentence produced here is never represented as a translation of an original context.
+
+The sentence generator is `local_qwen25_instruction`, enabled only when its local model path exists and `local_files_only` is true. It uses local Hugging Face `AutoTokenizer` and `AutoModelForCausalLM` with `do_sample=false` and `max_new_tokens=96`. It does not download models and must not be an NLLB or IndicTrans2 translation provider. Raw response and parsed JSON are retained.
+
+The POS adapter is external and configurable, with local command execution only. It receives `{"sentence":"…"}` on standard input and returns JSON such as `{"tagset":"CLE_URDU_POS_0.3","tokens":[{"surface":"…","tag":"NN","index":0}]}` on standard output. Raw stdout and stderr are retained in the audit. No models, packages, corpora, or taggers are downloaded by this phase.
+
+Only an adapter response explicitly marked `CLE_URDU_POS_0.3` can lead to `SYNTHETIC_CONTEXT_POS_SUPPORTED`. The observed tag maps to broad categories as follows: `NN` NOUN; `NNP` PROPN; `VBI`/`VBF` VERB; `AUXA`/`AUXP`/`AUXT`/`AUXM` AUX; `JJ` ADJ; `RB` ADV; `PRP`/`PDM`/`PRS`/`PRD`/`PRR`/`PRF`/`APNA` PRON; `PRE`/`PSP` ADP; `CC`/`SC`/`SCK`/`SCP` CONJ; `NEG`/`PRT`/`VALA` PART; `Q`/`CD`/`OD`/`FR`/`QM` NUM; and `FF` OTHER. English C7 broad categories use the existing Phase 2/3 rules. The comparison is category-level only, not an assertion that C7 and CLE labels are identical.
+
+`SYNTHETIC_CONTEXT_POS_SUPPORTED` requires exactly one target occurrence, exactly one matching tagged CLE token, and compatible English/Urdu broad categories. Every other result remains in the review queue. `AUTHENTIC_CONTEXT_POS_SUPPORTED` is intentionally not emitted in this phase. Semantic labels remain: “English-origin projected labels; synthetic-context POS-supported projection; not independently confirmed Urdu semantic labels.”
+
+The default configuration disables both adapters. Thus a normal initial run produces `SENTENCE_GENERATOR_UNAVAILABLE` for all input rows and does not invent sentences.

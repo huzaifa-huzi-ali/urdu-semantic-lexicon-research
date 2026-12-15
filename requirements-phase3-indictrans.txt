@@ -1,0 +1,8 @@
+# Dedicated Phase 3 IndicTrans2 environment (Python 3.12 only).
+# Do not install these pins into the project's existing .venv.
+transformers==4.46.3
+tokenizers==0.20.3
+IndicTransToolkit
+torch
+sentencepiece
+pytest>=8,<10

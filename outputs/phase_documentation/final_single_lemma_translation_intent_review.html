@@ -1,0 +1,353 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Single-Lemma Translation-Intent Review</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #5e6879;
+      --line: #d9dee8;
+      --paper: #ffffff;
+      --page: #f4f6fa;
+      --accent: #3158a6;
+      --accent-soft: #eaf0ff;
+      --warning: #8a5200;
+      --warning-soft: #fff4d8;
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--page);
+      color: var(--ink);
+      font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { width: min(1120px, calc(100% - 28px)); margin: 28px auto 48px; }
+    header {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 22px;
+      margin-bottom: 18px;
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(1.45rem, 3vw, 2rem); }
+    h2 { margin: 0; font-size: 1.08rem; }
+    p { margin: 7px 0; }
+    .notice {
+      margin-top: 14px;
+      padding: 11px 13px;
+      border-left: 4px solid var(--warning);
+      background: var(--warning-soft);
+      border-radius: 6px;
+    }
+    .toolbar { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
+    button {
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: white;
+      border-radius: 7px;
+      padding: 8px 12px;
+      font: inherit;
+      font-weight: 650;
+      cursor: pointer;
+    }
+    button.secondary { background: white; color: var(--accent); }
+    .counter { color: var(--muted); font-weight: 650; align-self: center; margin-left: auto; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      break-inside: avoid;
+    }
+    .card-heading { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+    .source-id { font: 650 0.83rem ui-monospace, SFMono-Regular, Consolas, monospace; color: var(--accent); }
+    .meta { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0; }
+    .chip {
+      background: #f0f2f6;
+      border: 1px solid #e0e4eb;
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 0.79rem;
+    }
+    .label { margin: 11px 0 4px; color: var(--muted); font-size: 0.75rem; font-weight: 750; letter-spacing: .035em; text-transform: uppercase; }
+    .suggestion {
+      background: var(--accent-soft);
+      border-radius: 7px;
+      padding: 9px 10px;
+    }
+    .suggestion strong { color: var(--accent); font-size: 0.73rem; letter-spacing: .03em; }
+    .alternatives { margin: 5px 0 0 18px; padding: 0; }
+    .readonly-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 12px; }
+    .readonly-item { border: 1px solid var(--line); background: #f8f9fc; border-radius: 7px; padding: 8px 9px; }
+    .readonly-item.full { grid-column: 1 / -1; }
+    .readonly-value { color: var(--ink); font: 650 0.78rem ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; }
+    .review-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; margin-top: 12px; }
+    .field.full { grid-column: 1 / -1; }
+    label { display: block; margin-bottom: 4px; color: var(--muted); font-size: 0.75rem; font-weight: 700; }
+    input, textarea, select {
+      width: 100%;
+      border: 1px solid #bfc7d5;
+      border-radius: 6px;
+      background: white;
+      color: var(--ink);
+      padding: 7px 8px;
+      font: inherit;
+    }
+    textarea { min-height: 60px; resize: vertical; }
+    footer {
+      margin-top: 18px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    code { overflow-wrap: anywhere; }
+    @media (max-width: 780px) {
+      .cards { grid-template-columns: 1fr; }
+      .counter { width: 100%; margin-left: 0; }
+    }
+    @media print {
+      body { background: white; }
+      main { width: 100%; margin: 0; }
+      header, .card, footer { border-color: #aaa; box-shadow: none; }
+      .toolbar { display: none; }
+      .cards { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Final Single-Lemma Translation-Intent Review</h1>
+    <p>Human review form for the 16 source-specific <code>HUMAN_USAGE_DECISION_REQUIRED</code> records. English usage alternatives are prompts for review, not approved interpretations.</p>
+    <div class="notice"><strong>No Urdu lemma or Urdu POS is requested from the reviewer.</strong> Complete only approved intended English usage, reviewer name, review date, and decision. The original English source consists of isolated token records; any previously retrieved English sentence is external context and is not a reconstruction of an original source sentence.</div>
+    <div class="toolbar">
+      <button type="button" id="download">Download completed TSV</button>
+      <button type="button" class="secondary" id="print">Print review cards</button>
+      <span class="counter" id="counter">0 of 16 decisions completed</span>
+    </div>
+  </header>
+
+  <section class="cards" id="cards" aria-label="Translation-intent review cards"></section>
+
+  <footer>
+    <h2>Approved next-run contract</h2>
+    <p>No pipeline is run by this page. After human approval, the intended final flow is:</p>
+    <p><strong>English approved usage → external English sentence with matching POS and usage → NLLB sentence translation → SimAlign target surface → locally installed pinned UDPipe model → Urdu POS + canonical single lemma → POS comparison → projected English USAS label only if compatible.</strong></p>
+    <p>Choosing <code>MARK_AS_URDU_MWE</code> prevents a phrase from being collapsed automatically into one lemma or one POS tag.</p>
+  </footer>
+</main>
+
+<script>
+const records = [
+  {source_id:"0000007:240",english_lemma:"standards",english_c7_pos:"NN2",english_broad_pos:"NOUN",english_usas_tags:"A5.1 G2.2 Q1.1 O2@",ambiguity_reason:"Plural common noun; quality, normative, legal, measurement, and textual senses remain unresolved by the isolated source record.",alternatives:["quality benchmarks","accepted rules or norms","measurement standards"]},
+  {source_id:"0000007:070",english_lemma:"like",english_c7_pos:"II",english_broad_pos:"ADP",english_usas_tags:"Z5",ambiguity_reason:"The source category permits an adpositional or comparative use, while the stored external example is idiomatic and is not original source context.",alternatives:["similar to her","cities such as Lahore","an idiomatic exclamation such as “like hell”"]},
+  {source_id:"0000003:040",english_lemma:"release",english_c7_pos:"VVI",english_broad_pos:"VERB",english_usas_tags:"A1.7- A9-",ambiguity_reason:"The verb can denote freeing, publishing, launching, issuing, or making something available, and these senses require different Urdu lexical choices.",alternatives:["release a prisoner","release a report","release a new product"]},
+  {source_id:"0000003:080",english_lemma:"model",english_c7_pos:"NN1",english_broad_pos:"NOUN",english_usas_tags:"O2/A5.4- A4.1 X4.2 A5.1+++ C1/S2mf B5/I3.2/S2mf",ambiguity_reason:"The noun can identify a person, representation, design or version, theoretical structure, or exemplar.",alternatives:["a fashion model","a scale model","a computer model","a model of good practice"]},
+  {source_id:"0000003:100",english_lemma:"Astra",english_c7_pos:"NP1",english_broad_pos:"PROPN",english_usas_tags:"Z3",ambiguity_reason:"The isolated proper-name or Latin-form record does not establish whether it denotes an entity name, a title element, or the Latin lexical item associated with stars.",alternatives:["Astra as a person or organization name","Astra as a product or title name","“ad astra” as a Latin phrase"]},
+  {source_id:"0000003:140",english_lemma:"concerns",english_c7_pos:"NN2",english_broad_pos:"NOUN",english_usas_tags:"E6- I2.1",ambiguity_reason:"The plural noun can denote worries, matters requiring attention, or business interests.",alternatives:["safety concerns","concerns to address","the company’s business concerns"]},
+  {source_id:"0000007:100",english_lemma:"web",english_c7_pos:"NN1",english_broad_pos:"NOUN",english_usas_tags:"Y2 L2 O2",ambiguity_reason:"The noun can denote the internet, a spider’s web, or a physical or abstract interconnected structure.",alternatives:["browse the web","a spider’s web","a web of relationships"]},
+  {source_id:"0000007:170",english_lemma:"quite",english_c7_pos:"RR@",english_broad_pos:"ADV",english_usas_tags:"A13.5 A13.6 A13.2",ambiguity_reason:"The degree adverb has scalar readings including completely, fairly, and exactly, which are not interchangeable in Urdu.",alternatives:["quite certain meaning completely","quite good meaning fairly","not quite equal meaning not exactly"]},
+  {source_id:"0000007:180",english_lemma:"meet",english_c7_pos:"VVI",english_broad_pos:"VERB",english_usas_tags:"S3.1 M6 A1.1.1 X9.2+ A6.1+",ambiguity_reason:"The verb can denote encountering, assembling, satisfying a condition, paying an obligation, or joining physically.",alternatives:["meet a friend","meet for a discussion","meet the requirements","meet the cost"]},
+  {source_id:"0000007:200",english_lemma:"bar",english_c7_pos:"NN1",english_broad_pos:"NOUN",english_usas_tags:"F2/H1c F2/H2 F2/H5 O2 O4.4 S8- G2.1c K2",ambiguity_reason:"The noun is highly polysemous across hospitality, objects, barriers, measurement, music, and legal-professional uses.",alternatives:["meet at a bar","place it on the bar","a metal bar","a bar to entry","the legal bar"]},
+  {source_id:"0000007:230",english_lemma:"company",english_c7_pos:"NN1",english_broad_pos:"NOUN",english_usas_tags:"I2.1/S5+c S5+c G3/S5+c S3.1 K4/S5+c",ambiguity_reason:"The noun can denote a business organization, companionship, a group of people, a military unit, or a performing troupe.",alternatives:["work for a company","enjoy someone’s company","a company of actors","an army company"]},
+  {source_id:"0000007:250",english_lemma:"Saachi",english_c7_pos:"NP1",english_broad_pos:"PROPN",english_usas_tags:"Z1mf[i3.2.1 Z3c[i3.2.1",ambiguity_reason:"The proper name has no selected external context, so the referenced entity and intended Urdu orthography are not grounded.",alternatives:["Saachi as a person’s name","Saachi as an organization or brand","Saachi as a title or fictional name"]},
+  {source_id:"0000007:270",english_lemma:"head",english_c7_pos:"NN1",english_broad_pos:"NOUN",english_usas_tags:"B1 S7.1+/S2mf P1/S2mf X1 M6 A4.1 S2mf F2 H5/M4%",ambiguity_reason:"The noun can denote a body part, leader, top or front, source, measure, toilet, or other domain-specific concepts.",alternatives:["a person’s head","head of department","the head of the table","cattle counted per head"]},
+  {source_id:"0000003:110",english_lemma:"due",english_c7_pos:"II21",english_broad_pos:"ADP",english_usas_tags:"A2.2[i1.2.1",ambiguity_reason:"The composite adpositional record has no selected context and can participate in causal, scheduled, expected, or payment-related constructions.",alternatives:["due to bad weather","due for publication","payment due to the supplier"]},
+  {source_id:"0000003:180",english_lemma:"on",english_c7_pos:"II",english_broad_pos:"ADP",english_usas_tags:"Z5",ambiguity_reason:"The adposition can mark spatial contact, topic, time, state, continuation, or a phrasal-verb particle; the stored “Go on!” example is not original context.",alternatives:["on the table","a book on history","on Monday","go on speaking"]},
+  {source_id:"0000007:310",english_lemma:"at",english_c7_pos:"II",english_broad_pos:"ADP",english_usas_tags:"Z5",ambiguity_reason:"The adposition can mark location, time, target, rate, or state, while the stored “At ease.” example is construction-specific and not original context.",alternatives:["at the station","at noon","look at the screen","at ease"]}
+];
+
+const reviewFields = [
+  "approved_intended_english_usage",
+  "reviewer_name",
+  "review_date",
+  "decision"
+];
+
+const decisionOptions = [
+  "APPROVE_SINGLE_LEMMA",
+  "MARK_AS_URDU_MWE",
+  "EXCLUDE_FROM_SINGLE_LEMMA_LEXICON",
+  "NEEDS_FURTHER_REVIEW"
+];
+
+const pipelineReservedFields = Object.freeze({
+  approved_single_urdu_lemma: "",
+  approved_urdu_broad_pos: ""
+});
+
+const cards = document.getElementById("cards");
+
+function addText(parent, className, text) {
+  const element = document.createElement("div");
+  element.className = className;
+  element.textContent = text;
+  parent.appendChild(element);
+  return element;
+}
+
+function field(labelText, control) {
+  const wrapper = document.createElement("div");
+  wrapper.className = "field";
+  const label = document.createElement("label");
+  label.textContent = labelText;
+  label.htmlFor = control.id;
+  wrapper.append(label, control);
+  return wrapper;
+}
+
+records.forEach((record, index) => {
+  const card = document.createElement("article");
+  card.className = "card";
+  card.dataset.index = index;
+
+  const heading = document.createElement("div");
+  heading.className = "card-heading";
+  const title = document.createElement("h2");
+  title.textContent = record.english_lemma;
+  const source = document.createElement("span");
+  source.className = "source-id";
+  source.textContent = record.source_id;
+  heading.append(title, source);
+  card.appendChild(heading);
+
+  const meta = document.createElement("div");
+  meta.className = "meta";
+  ["C7: " + record.english_c7_pos, "USAS: " + record.english_usas_tags].forEach(value => addText(meta, "chip", value));
+  card.appendChild(meta);
+
+  addText(card, "label", "Why ambiguous");
+  addText(card, "ambiguity", record.ambiguity_reason);
+
+  const suggestion = document.createElement("div");
+  suggestion.className = "suggestion";
+  const suggestionLabel = document.createElement("strong");
+  suggestionLabel.textContent = "NON-BINDING_SUGGESTION — ENGLISH USAGE ALTERNATIVES";
+  const list = document.createElement("ul");
+  list.className = "alternatives";
+  record.alternatives.forEach(value => {
+    const item = document.createElement("li");
+    item.textContent = value;
+    list.appendChild(item);
+  });
+  suggestion.append(suggestionLabel, list);
+  card.appendChild(suggestion);
+
+  const readonly = document.createElement("div");
+  readonly.className = "readonly-grid";
+  [
+    ["Expected English broad POS", record.english_broad_pos, false],
+    ["Final Urdu lemma", "TO_BE_DERIVED_BY_NLLB_AND_UDPIPE_AFTER_APPROVAL", true],
+    ["Final Urdu POS", "TO_BE_OBSERVED_BY_UDPIPE_AFTER_APPROVAL", true]
+  ].forEach(([labelText, value, full]) => {
+    const item = document.createElement("div");
+    item.className = "readonly-item" + (full ? " full" : "");
+    addText(item, "label", labelText);
+    addText(item, "readonly-value", value);
+    readonly.appendChild(item);
+  });
+  card.appendChild(readonly);
+
+  const grid = document.createElement("div");
+  grid.className = "review-grid";
+
+  const usage = document.createElement("textarea");
+  usage.id = `usage-${index}`;
+  usage.dataset.field = reviewFields[0];
+  const usageField = field("Approved intended English usage", usage);
+  usageField.classList.add("full");
+
+  const reviewer = document.createElement("input");
+  reviewer.id = `reviewer-${index}`;
+  reviewer.dataset.field = reviewFields[1];
+
+  const date = document.createElement("input");
+  date.id = `date-${index}`;
+  date.type = "date";
+  date.dataset.field = reviewFields[2];
+
+  const decision = document.createElement("select");
+  decision.id = `decision-${index}`;
+  decision.dataset.field = reviewFields[3];
+  const blank = document.createElement("option");
+  blank.value = "";
+  blank.textContent = "— Select after review —";
+  decision.appendChild(blank);
+  decisionOptions.forEach(value => {
+    const option = document.createElement("option");
+    option.value = value;
+    option.textContent = value;
+    decision.appendChild(option);
+  });
+  const decisionField = field("Decision", decision);
+  decisionField.classList.add("full");
+
+  grid.append(
+    usageField,
+    field("Reviewer name", reviewer),
+    field("Review date", date),
+    decisionField
+  );
+  card.appendChild(grid);
+  cards.appendChild(card);
+});
+
+function updateCounter() {
+  const completed = [...document.querySelectorAll('select[data-field="decision"]')].filter(select => select.value).length;
+  document.getElementById("counter").textContent = `${completed} of ${records.length} decisions completed`;
+}
+
+document.addEventListener("change", updateCounter);
+document.getElementById("print").addEventListener("click", () => window.print());
+
+function tsvCell(value) {
+  return String(value ?? "").replace(/[\t\r\n]+/g, " ").trim();
+}
+
+document.getElementById("download").addEventListener("click", () => {
+  if (pipelineReservedFields.approved_single_urdu_lemma !== "" || pipelineReservedFields.approved_urdu_broad_pos !== "") {
+    throw new Error("Pipeline-reserved Urdu lemma and POS fields must remain blank before the final run.");
+  }
+  const header = [
+    "source_id","english_lemma","english_c7_pos","expected_english_broad_pos","english_usas_tags",
+    "ambiguity_reason","english_usage_alternatives","final_urdu_lemma","final_urdu_pos",
+    "approved_intended_english_usage","approved_single_urdu_lemma","approved_urdu_broad_pos",
+    "reviewer_name","review_date","decision"
+  ];
+  const lines = [header.join("\t")];
+  document.querySelectorAll(".card").forEach(card => {
+    const record = records[Number(card.dataset.index)];
+    const values = {};
+    card.querySelectorAll("[data-field]").forEach(control => { values[control.dataset.field] = control.value; });
+    lines.push([
+      record.source_id, record.english_lemma, record.english_c7_pos, record.english_broad_pos,
+      record.english_usas_tags, record.ambiguity_reason,
+      "NON-BINDING_SUGGESTION: " + record.alternatives.join(" | "),
+      "TO_BE_DERIVED_BY_NLLB_AND_UDPIPE_AFTER_APPROVAL",
+      "TO_BE_OBSERVED_BY_UDPIPE_AFTER_APPROVAL",
+      values.approved_intended_english_usage || "",
+      pipelineReservedFields.approved_single_urdu_lemma,
+      pipelineReservedFields.approved_urdu_broad_pos,
+      values.reviewer_name || "",
+      values.review_date || "",
+      values.decision || ""
+    ].map(tsvCell).join("\t"));
+  });
+  const blob = new Blob(["\ufeff" + lines.join("\r\n") + "\r\n"], {type: "text/tab-separated-values;charset=utf-8"});
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(blob);
+  link.download = "final_single_lemma_translation_intent_review.tsv";
+  link.click();
+  URL.revokeObjectURL(link.href);
+});
+
+updateCounter();
+</script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	urdu_candidate	synthetic_urdu_sentence	target_occurrence_count	phase31_trace_join_status	phase5_status	unlt_command	java_version	tnt_path	tnt_version	unlt_raw_output	unlt_raw_stderr	unlt_tagset	observed_tokens_and_tags	target_token_evidence	observed_unlt_pos	observed_broad_pos	broad_pos_comparison	phase51_status	notes
+0000003	060	new	JJ	ADJ	نیا	نیا چھوٹا ہے۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000003	080	model	NN1	NOUN	ماڈل	ماڈل کی مدت کے بعد اس کے ساتھ ہمارا تجارت نشان دیگریں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000003	140	concerns	NN2	NOUN	خدشات	خدشات کے لیے ایک نیا سرگرمی جنتی ہوں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000003	190	Tuesday	NPD1	PROPN	منگل	منگل کے نام سے ایک کتاب تحریر کردیں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	030	system	NN1	NOUN	نظام	نظام کے لیے ایک جدید سیستم بنائیں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	060	tasks	NN2	NOUN	کام	کام کے لیے ایک مہمان بنائیں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	080	browsing	VVG	VERB	براؤزنگ	براؤزنگ کے بعد یہ کسی بھی کار کر سکتا ہے۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	100	web	NN1	NOUN	ویب	ویب کے متعلق کسی موضوع پر بحث کرنا سخت ہے۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	200	bar	NN1	NOUN	بار	میں بار پانی دے رہا ہوں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	230	company	NN1	NOUN	کمپنی	کمپنی کے اہل سے بات کرنا ممکن نہیں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	240	standards	NN2	NOUN	معیارات	معیارات کے لئے ایک سامان بنائیں	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	250	Saachi	NP1	PROPN	ساچی	ساچی کے نام سے ایک شخص کا ذکر کرتے ہوئے میں آئیں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	260	Jain	NP1	PROPN	جین	جین کے نام سے ایک شخص کا ذکر کردیں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	270	head	NN1	NOUN	سر	سر کے طور پر ایک نفر نظر ہوا۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	
+0000007	300	systems	NN2	NOUN	نظام	نظام کے لیے ایک جدید سیستم بنائیں۔	1	EXACT_PHASE31_CONSENSUS_MATCH	CLE_TAGGER_UNAVAILABLE													UNLT_TNT_UNAVAILABLE	

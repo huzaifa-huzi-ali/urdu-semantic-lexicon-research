@@ -1,0 +1,46 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v2_1_mwe_classification_correction",
+  "run_timestamp_utc": "2026-10-16T03:23:43Z",
+  "source_count": 33,
+  "supported_count": 30,
+  "support_reporting_counts": {
+    "AUTOMATIC_CONTEXTUAL_POS_SUPPORTED": 29,
+    "CONTROLLED_CANONICAL_LEMMA_POS_SUPPORTED": 1,
+    "TOTAL_POS_SUPPORTED": 30
+  },
+  "controlled_canonical_lemma_record": {
+    "source_id": "0000003:020",
+    "aligned_surface": "گا",
+    "udpipe_raw_lemma": "گانا",
+    "canonical_urdu_lemma": "ہونا",
+    "canonicalization_basis": "UDPipe lemma is invalid for the observed future auxiliary surface; user-approved canonical auxiliary lemma retained."
+  },
+  "status_counts": {
+    "CONTEXTUAL_UDPIPE_POS_SUPPORTED_PROJECTED_ENGLISH_USAS_LABELS": 30,
+    "HUMAN_USAGE_DECISION_REQUIRED": 1,
+    "REVIEWER_MARKED_URDU_MWE": 2
+  },
+  "evidence_type_counts": {
+    "strict_single_lemma_pos_supported": 30,
+    "user_controlled_will_aux_support": 1,
+    "genitive_function_word_support": 2,
+    "human_usage_decision_required": 1,
+    "mwe": 2,
+    "true_pos_mismatch": 0,
+    "tagger_review": 0,
+    "alignment_review": 0
+  },
+  "prior_v2_audit_preserved_at": "data/experiments/final_contextual_single_urdu_lemma_v2_audit.tsv",
+  "prior_v2_audit_sha256": "4873349665e1d0f2d153d52d73d35f08c7b09e686f95324a01406368f413a6fd",
+  "controlled_records_rerun": [
+    "0000003:020",
+    "0000007:210",
+    "0000007:280"
+  ],
+  "browsing_human_review_record": "0000007:080",
+  "retained_mwe_records": [
+    "0000003:110",
+    "0000007:070"
+  ],
+  "hmm_used_as_final_authority": false
+}

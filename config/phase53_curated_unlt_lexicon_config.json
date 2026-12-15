@@ -1,0 +1,11 @@
+{
+  "schema": "phase53_curated_unlt_lexicon_pos_v1",
+  "curated_dataset_path": "docs/resources/UNLT-POS-Train-Dataset.txt",
+  "content_candidates_path": "data/experiments/phase52_nllb_single_token_candidates.tsv",
+  "function_candidates_path": "data/experiments/phase52_nllb_function_word_candidates.tsv",
+  "phase52_audit_path": "data/experiments/phase52_hmm_pos_audit.tsv",
+  "comparison_normalization": "Unicode NFC only",
+  "phase52_fallback_for_not_found_only": true,
+  "exclude_multiword_expressions": true,
+  "never_run_qwen_or_hmm": true
+}

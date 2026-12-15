@@ -1,0 +1,599 @@
+{
+  "schema": "phase61_tatoeba_retrieval_manifest_v1",
+  "retrieved_at_utc": "2026-10-14T21:58:42Z",
+  "api_base": "https://api.tatoeba.org/v1/sentences",
+  "official_api_only": true,
+  "query_policy": "English-only; showtrans=none; no direct Urdu pair required; bounded search result count.",
+  "simalign_error": "",
+  "nllb_error": "",
+  "hmm_error": "",
+  "candidate_runs": [
+    {
+      "document_id": "0000007",
+      "token_id": "240",
+      "english_lemma": "standards",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=standards&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 439,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 2245899,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "260",
+      "english_lemma": "Jain",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Jain&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 1,
+        "returned": 1
+      },
+      "attempted_sentences": 1,
+      "selected_sentence_id": 13712927,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "020",
+      "english_lemma": "will",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=will&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 46555,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 321322,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "070",
+      "english_lemma": "like",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=like&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 68030,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 11204933,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "040",
+      "english_lemma": "release",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=release&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 763,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 14015046,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "080",
+      "english_lemma": "browsing",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=browsing&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 77,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 8655551,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "060",
+      "english_lemma": "new",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=new&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 14556,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 1674447,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "080",
+      "english_lemma": "model",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=model&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 680,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 5828973,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "100",
+      "english_lemma": "Astra",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Astra&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 1,
+        "returned": 1
+      },
+      "attempted_sentences": 1,
+      "selected_sentence_id": 635453,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "130",
+      "english_lemma": "safety",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=safety&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 581,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 4496715,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "140",
+      "english_lemma": "concerns",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=concerns&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 1723,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 11935206,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "190",
+      "english_lemma": "Tuesday",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Tuesday&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 369,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 14071079,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "030",
+      "english_lemma": "system",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=system&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 1969,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 7204295,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "060",
+      "english_lemma": "tasks",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=tasks&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 730,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 10834250,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "100",
+      "english_lemma": "web",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=web&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 318,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 12266489,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "170",
+      "english_lemma": "quite",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=quite&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 6712,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 12765836,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "180",
+      "english_lemma": "meet",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=meet&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 8505,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 2241041,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "200",
+      "english_lemma": "bar",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=bar&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 1348,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 2192233,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "230",
+      "english_lemma": "company",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=company&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 3663,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 5852089,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "250",
+      "english_lemma": "Saachi",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=Saachi&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 0,
+        "returned": 0
+      },
+      "attempted_sentences": 0,
+      "selected_sentence_id": "",
+      "selection_reason": "NO_TATOEBA_RESULTS",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "270",
+      "english_lemma": "head",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=head&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 5250,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 12857321,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "290",
+      "english_lemma": "safety",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=safety&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 581,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 4496715,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "300",
+      "english_lemma": "systems",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=systems&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 1969,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 10904941,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "330",
+      "english_lemma": "said",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=said&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 62998,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 5355042,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "030",
+      "english_lemma": "not",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=not&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 71262,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": "",
+      "selection_reason": "NO_USABLE_POS_MATCH",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "110",
+      "english_lemma": "due",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=due&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 1152,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": "",
+      "selection_reason": "NO_USABLE_POS_MATCH",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000003",
+      "token_id": "180",
+      "english_lemma": "on",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=on&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 85443,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 1068332,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "110",
+      "english_lemma": "and",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=and&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 172546,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 9929611,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "150",
+      "english_lemma": "itself",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=itself&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 938,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 786704,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "161",
+      "english_lemma": "n't",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=n%27t&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 22,
+        "returned": 22
+      },
+      "attempted_sentences": 22,
+      "selected_sentence_id": "",
+      "selection_reason": "NO_USABLE_POS_MATCH",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "210",
+      "english_lemma": "of",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=of&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 176665,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 433492,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "280",
+      "english_lemma": "of",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=of&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 176665,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 433492,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    },
+    {
+      "document_id": "0000007",
+      "token_id": "310",
+      "english_lemma": "at",
+      "query": {
+        "url": "https://api.tatoeba.org/v1/sentences?lang=eng&q=at&sort=words&limit=30&is_unapproved=no&showtrans=none",
+        "total": 63844,
+        "returned": 30
+      },
+      "attempted_sentences": 30,
+      "selected_sentence_id": 28490,
+      "selection_reason": "EXACT_ONCE_BROAD_POS_MATCH_SHORTEST_USABLE",
+      "tatoeba_urdu_pair_required": false
+    }
+  ],
+  "alignment_rerun_at_utc": "2026-10-14T22:30:09Z",
+  "alignment_only_rerun": true,
+  "tatoeba_retrieval_repeated": false,
+  "nllb_translation_repeated": false,
+  "simalign_model_provenance": {
+    "provider": "cisnlp/simalign",
+    "package": "simalign",
+    "package_version": "0.4",
+    "requested_model_id": "bert-base-multilingual-cased",
+    "canonical_model_id": "google-bert/bert-base-multilingual-cased",
+    "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+    "download_started_at_utc": "2026-10-14T22:04:53Z",
+    "download_completed_at_utc": "2026-10-14T22:22:14Z",
+    "license": "apache-2.0",
+    "local_cache_path": "C:/Users/LENOVO/.cache/huggingface/hub/models--google-bert--bert-base-multilingual-cased/snapshots/3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+    "weight_file": "model.safetensors",
+    "weight_size_bytes": 714290682,
+    "weight_sha256": "876f584f15ebf14887dec17539c114bb99a032e96b9e72507a51c41e205337fc",
+    "local_files_only": true
+  },
+  "simalign_smoke_test": {
+    "api": "SentenceAligner.get_word_aligns(source_tokens, target_tokens)",
+    "source_tokens": [
+      "This",
+      "model",
+      "is",
+      "useful",
+      "."
+    ],
+    "target_tokens": [
+      "یہ",
+      "ماڈل",
+      "مفید",
+      "ہے۔"
+    ],
+    "raw_output": {
+      "inter": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "itermax": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ],
+      "mwmf": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          2
+        ],
+        [
+          3,
+          2
+        ],
+        [
+          4,
+          3
+        ]
+      ]
+    },
+    "selected_method": "itermax",
+    "offline": true
+  },
+  "alignment_summary": {
+    "source_records": 33,
+    "successful_alignments": 27,
+    "one_token_spans": 27,
+    "multiword_spans": 0,
+    "pos_supported": 9,
+    "pos_mismatch": 3,
+    "changed_surface_review": 13,
+    "review_or_unavailable": 21,
+    "status_counts": {
+      "CONTEXTUAL_NLLB_POS_MISMATCH": 3,
+      "CONTEXTUAL_NLLB_ALIGNMENT_REVIEW": 2,
+      "CONTEXTUAL_NLLB_CANDIDATE_DIFFERENT": 13,
+      "CONTEXTUAL_NLLB_POS_SUPPORTED": 9,
+      "CONTEXTUAL_NLLB_HMM_RUNTIME_ERROR": 2,
+      "TATOEBA_ENGLISH_CONTEXT_NOT_FOUND": 1,
+      "TATOEBA_ENGLISH_CONTEXT_REVIEW": 3
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v2_1_mwe_classification_correction",
+  "base_config": "config/final_contextual_single_urdu_lemma_config.json",
+  "v2_config": "config/final_contextual_single_urdu_lemma_config_v2.json",
+  "prior_v2_audit": "data/experiments/final_contextual_single_urdu_lemma_v2_audit.tsv",
+  "phase61_audit": "data/experiments/phase61_english_context_simalign_pos_audit.tsv",
+  "outputs": {
+    "audit": "data/experiments/final_contextual_single_urdu_lemma_v2_1_audit.tsv",
+    "review_queue": "data/experiments/final_contextual_single_urdu_lemma_v2_1_review_queue.tsv",
+    "strict_lexicon": "outputs/final_contextual_single_urdu_lemma_lexicon_v2_1.tsv",
+    "mwe_resource": "outputs/final_contextual_urdu_mwe_resource_v2_1.tsv",
+    "html_report": "outputs/reports/final_contextual_single_urdu_lemma_report_v2_1.html",
+    "run_manifest": "data/experiments/final_contextual_single_urdu_lemma_v2_1_run_manifest.json"
+  },
+  "reclassifications": {
+    "0000003:020": "CONTROLLED_SINGLE_LEMMA_CONTEXTUAL_PIPELINE",
+    "0000007:080": "HUMAN_USAGE_DECISION_REQUIRED",
+    "0000007:210": "CONTROLLED_SINGLE_TOKEN_FUNCTION_WORD_PIPELINE",
+    "0000007:280": "CONTROLLED_SINGLE_TOKEN_FUNCTION_WORD_PIPELINE"
+  },
+  "will_control": {
+    "source_id": "0000003:020",
+    "expected_urdu_broad_pos": "AUX",
+    "canonical_urdu_lemma": "ہونا",
+    "allowed_contextual_examples": ["ہوگا", "ہوگی", "ہوں گے"],
+    "acceptance_rule": "The aligned Urdu token must have UDPipe UPOS AUX. The contextual surface, UDPipe-observed lemma, and user-controlled canonical lemma are preserved separately.",
+    "candidates": [
+      {
+        "provider": "Tatoeba",
+        "id": "13696449",
+        "url": "https://tatoeba.org/en/sentences/show/13696449",
+        "license": "CC BY 2.0 FR",
+        "owner": "rul",
+        "sentence": "Tomorrow will be Monday.",
+        "english_target_surface": "will",
+        "usage_match_reason": "Will is the future auxiliary in a copular future clause."
+      }
+    ]
+  },
+  "of_controls": {
+    "0000007:210": {
+      "expected_urdu_broad_pos": "ADP",
+      "approved_intended_english_usage": "possessive/genitive of",
+      "context": {
+        "provider": "Tatoeba",
+        "id": "11886645",
+        "url": "https://tatoeba.org/en/sentences/show/11886645",
+        "license": "CC BY 2.0 FR",
+        "owner": "Amastan",
+        "sentence": "I love the color of your car.",
+        "english_target_surface": "of",
+        "usage_match_reason": "Of marks a possessive/genitive relationship."
+      }
+    },
+    "0000007:280": {
+      "expected_urdu_broad_pos": "ADP",
+      "approved_intended_english_usage": "possessive/genitive of",
+      "context": {
+        "provider": "Tatoeba",
+        "id": "12966593",
+        "url": "https://tatoeba.org/en/sentences/show/12966593",
+        "license": "CC BY 2.0 FR",
+        "owner": "anzart",
+        "sentence": "The door of my house is always open.",
+        "english_target_surface": "of",
+        "usage_match_reason": "Of marks a possessive/genitive relationship."
+      }
+    }
+  },
+  "browsing_review": {
+    "source_id": "0000007:080",
+    "status": "HUMAN_USAGE_DECISION_REQUIRED",
+    "rule": "Do not force دیکھنا or براؤز کرنا. A future approved web-browsing context may yield a single aligned VERB with lemma دیکھنا; a naturally produced multi-token construction remains an Urdu MWE."
+  },
+  "retained_mwes": {
+    "0000007:070": {
+      "english_lemma": "like",
+      "expected_urdu_mwe": "کی طرح",
+      "reason": "Approved comparative phrase; excluded from strict single-token lemma output."
+    },
+    "0000003:110": {
+      "english_lemma": "due",
+      "expected_urdu_mwe": "کی وجہ سے",
+      "reason": "Approved causal phrase; excluded from strict single-token lemma output."
+    }
+  }
+}

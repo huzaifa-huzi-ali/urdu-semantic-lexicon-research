@@ -1,0 +1,10 @@
+[submodule "tools/UNLT"]
+	path = tools/UNLT
+	url = https://github.com/UCREL/UNLT
+[submodule "tools/Urdu-POS-Tagger"]
+	path = tools/Urdu-POS-Tagger
+	url = https://github.com/peermohtaram/Urdu-POS-Tagger
+	ignore = untracked
+[submodule "tools/udpipe2_runtime"]
+	path = tools/udpipe2_runtime
+	url = https://github.com/ufal/udpipe.git

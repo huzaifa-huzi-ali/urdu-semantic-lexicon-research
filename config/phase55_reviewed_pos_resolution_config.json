@@ -1,0 +1,16 @@
+{
+  "schema": "phase55_reviewed_pos_resolution_v1",
+  "phase54_audit_path": "data/experiments/phase54_unified_pos_evidence_audit.tsv",
+  "phase52_audit_path": "data/experiments/phase52_hmm_pos_audit.tsv",
+  "manual_adjudications_path": "data/experiments/phase55_manual_pos_adjudications.tsv",
+  "audit_output_path": "data/experiments/phase55_reviewed_pos_resolution_audit.tsv",
+  "review_queue_path": "data/experiments/phase55_review_queue.tsv",
+  "documentation_page_path": "outputs/phase_documentation/phase_05_5.html",
+  "identity_key": ["document_id", "token_id"],
+  "manual_decision_status": "MANUAL_CONTEXTUAL_POS_SUPPORTED",
+  "pos_shift_source_ids": [
+    {"document_id": "0000003", "token_id": "040", "english_lemma": "release", "urdu_candidate": "رہائی", "english_broad_pos": "VERB", "observed_urdu_broad_pos": "NOUN"},
+    {"document_id": "0000007", "token_id": "080", "english_lemma": "browsing", "urdu_candidate": "براؤزنگ", "english_broad_pos": "VERB", "observed_urdu_broad_pos": "NOUN"}
+  ],
+  "quite_review_note": "Do not guess ADV for curated Q; retain as ambiguous pending a documented tagset decision."
+}

@@ -1,0 +1,12 @@
+document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	english_usas_tags	nllb_urdu_candidate	projected_cle_urdu_pos	source_group	exclusion_reason
+0000003	020	will	VM	AUX	T1.1.3	ہونگے	AUXM	FUNCTION	
+0000003	030	not	XX	PART	Z6	نہیں	PRT	FUNCTION	
+0000003	110	due	II21	ADP	A2.2[i1.2.1	ادائگی	PSP	FUNCTION	
+0000003	180	on	II	ADP	Z5	پر	PSP	FUNCTION	
+0000007	070	like	II	ADP	Z5	جیسے	PSP	FUNCTION	
+0000007	110	and	CC	CONJ	Z5	اور	CC	FUNCTION	
+0000007	150	itself	PPX1	PRON	S5-[i2.2.2 Z8	خود	PRP	FUNCTION	
+0000007	161	n't	XX	PART	Z6	نہیں	PRT	FUNCTION	
+0000007	210	of	IO	ADP	Z5	کے	PSP	FUNCTION	
+0000007	280	of	IO	ADP	Z5	کے	PSP	FUNCTION	
+0000007	310	at	II	ADP	Z5	میں	PSP	FUNCTION	

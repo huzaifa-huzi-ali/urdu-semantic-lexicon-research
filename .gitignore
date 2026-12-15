@@ -1,0 +1,12 @@
+.venv*/
+.hf_models/
+.nltk_data/
+.pytest_cache/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+/tools/udpipe2_env/
+/tools/udpipe2_models/*.bin
+/tools/udpipe2_models/*.download
+/tools/udpipe2_models/verified_parts_*/

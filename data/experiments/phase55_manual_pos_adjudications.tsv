@@ -1,0 +1,5 @@
+document_id	token_id	english_lemma	nllb_selected_urdu_candidate	phase54_status	reviewer	review_basis	manually_resolved_broad_pos	decision	notes
+0000007	240	standards	معیارات	SYNTHETIC_FALLBACK_POS_MISMATCH	User	User linguistic review; Phase 5.2 HMM NNP result rejected for this source occurrence	NOUN	MANUAL_CONTEXTUAL_POS_SUPPORTED	Source-specific contextual adjudication; raw Phase 5.2 and 5.3 evidence retained.
+0000007	260	Jain	جین	CURATED_DIRECT_POS_MISMATCH	User	User linguistic review; named-entity source occurrence	PROPN	MANUAL_CONTEXTUAL_POS_SUPPORTED	Source-specific named-entity adjudication; curated NN label retained as raw evidence.
+0000003	020	will	ہونگے	CURATED_DIRECT_POS_MISMATCH	User	User linguistic review; intended auxiliary/future function	AUX	MANUAL_CONTEXTUAL_POS_SUPPORTED	Source-specific auxiliary/future-function adjudication; curated NN label retained as raw evidence.
+0000007	070	like	جیسے	CURATED_DIRECT_POS_MISMATCH	User	User linguistic review; intended adposition/comparative function	ADP	MANUAL_CONTEXTUAL_POS_SUPPORTED	Source-specific adposition/comparative adjudication; curated PRR label retained as raw evidence.

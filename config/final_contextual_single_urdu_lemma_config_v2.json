@@ -1,0 +1,46 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v2",
+  "base_config": "config/final_contextual_single_urdu_lemma_config.json",
+  "prior_final_audit": "data/experiments/final_contextual_single_urdu_lemma_audit.tsv",
+  "outputs": {
+    "audit": "data/experiments/final_contextual_single_urdu_lemma_v2_audit.tsv",
+    "review_queue": "data/experiments/final_contextual_single_urdu_lemma_v2_review_queue.tsv",
+    "strict_lexicon": "outputs/final_contextual_single_urdu_lemma_lexicon_v2.tsv",
+    "mwe_resource": "outputs/final_contextual_urdu_mwe_resource_v2.tsv",
+    "html_report": "outputs/reports/final_contextual_single_urdu_lemma_report_v2.html",
+    "run_manifest": "data/experiments/final_contextual_single_urdu_lemma_v2_run_manifest.json"
+  },
+  "release_control": {
+    "source_id": "0000003:040",
+    "approved_intended_english_usage": "release a bird or prisoner so it can go free",
+    "required_urdu_lemma": "چھوڑنا",
+    "required_urdu_upos": "VERB",
+    "required_urdu_broad_pos": "VERB",
+    "retired_context": "Don't release that prisoner.",
+    "candidates": [
+      {"provider":"Tatoeba","id":"8079033","url":"https://tatoeba.org/en/sentences/show/8079033","license":"CC BY 2.0 FR","owner":"CK","sentence":"Release the prisoners.","english_target_surface":"Release","usage_match_reason":"Set prisoners free."},
+      {"provider":"Tatoeba","id":"7113472","url":"https://tatoeba.org/en/sentences/show/7113472","license":"CC BY 2.0 FR","owner":"CM","sentence":"Tom released the bird.","english_target_surface":"released","usage_match_reason":"Set a bird free."},
+      {"provider":"Tatoeba","id":"11177422","url":"https://tatoeba.org/en/sentences/show/11177422","license":"CC BY 2.0 FR","owner":"SunnyMoon","sentence":"I release the horses.","english_target_surface":"release","usage_match_reason":"Set animals free; same approved set-free verbal sense."},
+      {"provider":"Tatoeba","id":"9233234","url":"https://tatoeba.org/en/sentences/show/9233234","license":"CC BY 2.0 FR","owner":"CK","sentence":"Release the dog.","english_target_surface":"Release","usage_match_reason":"Set an animal free; same approved set-free verbal sense."},
+      {"provider":"Tatoeba","id":"14015046","url":"https://tatoeba.org/en/sentences/show/14015046","license":"CC BY 2.0 FR","owner":"haomakk","sentence":"Release me.","english_target_surface":"Release","usage_match_reason":"Set a person free."}
+    ],
+    "preferred_candidate_id": "11177422"
+  },
+  "context_overrides": {
+    "0000003:190": {
+      "provider": "User-approved temporal context",
+      "id": "USER_TEMPORAL_TUESDAY_001",
+      "url": "",
+      "license": "User-supplied research instruction",
+      "owner": "User",
+      "sentence": "I will travel on Tuesday.",
+      "usage_match_reason": "Tuesday is a temporal weekday name rather than a predicate adjective."
+    }
+  },
+  "special_rules": {
+    "temporal_name_source_id": "0000003:190",
+    "negative_contraction_source_id": "0000007:161",
+    "function_word_source_ids": ["0000003:180", "0000007:310"],
+    "punctuation_to_separate": [".", "۔", "؟", "!", "،", "؛", ":"]
+  }
+}

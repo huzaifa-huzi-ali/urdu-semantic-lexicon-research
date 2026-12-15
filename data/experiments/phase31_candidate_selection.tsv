@@ -1,0 +1,49 @@
+document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	projected_cle_urdu_pos	projected_urdu_broad_pos	nllb_normalized_urdu_candidate	nllb_eligibility_status	indictrans_normalized_urdu_candidate	indictrans_eligibility_status	selection_outcome	selected_provider	selected_urdu_candidate	evidence_note
+0000003	020	will	VM	AUX	AUXM	AUX	ہونگے	GRAMMAR_DEPENDENT_REVIEW	کرے گا	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000003	030	not	XX	PART	PRT	PART	نہیں	GRAMMAR_DEPENDENT_REVIEW	نہیں	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000003	040	release	VVI	VERB	VBI	VERB	رہائی	LEXICAL_CANDIDATE	ریلیز	LEXICAL_CANDIDATE	MODEL_DISAGREEMENT_REVIEW			Both providers supplied different projected one-word candidates.
+0000003	050	its	APPGE	PRON	PRP	PRON	اس کا	GRAMMAR_DEPENDENT_REVIEW	اس کا	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000003	060	new	JJ	ADJ	JJ	ADJ	نیا	LEXICAL_CANDIDATE	نیا	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	نیا	Both providers supplied the same Urdu-script projected one-word candidate.
+0000003	070	AI	NN1	NOUN	NN	NOUN	AI	LATIN_OR_UNTRANSLATED_OUTPUT	اے آئی	GRAMMAR_DEPENDENT_REVIEW	MULTIWORD_LEXICAL_EXPRESSION_REVIEW			Urdu-script multiword expression retained for the separate dictionary section.
+0000003	080	model	NN1	NOUN	NN	NOUN	ماڈل	LEXICAL_CANDIDATE	ماڈل	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	ماڈل	Both providers supplied the same Urdu-script projected one-word candidate.
+0000003	100	Astra	NP1	PROPN	NNP	PROPN	آسٹر	LEXICAL_CANDIDATE	استرا	LEXICAL_CANDIDATE	MODEL_DISAGREEMENT_REVIEW			Both providers supplied different projected one-word candidates.
+0000003	110	due	II21	ADP	PSP	ADP	ادائگی	GRAMMAR_DEPENDENT_REVIEW	واجب الادا	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000003	120	to	II22	ADP	PSP	ADP	کرنے کے لئے	GRAMMAR_DEPENDENT_REVIEW	کے لیے	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000003	130	safety	NN1	NOUN	NN	NOUN	حفاظت	LEXICAL_CANDIDATE	تحفظ	LEXICAL_CANDIDATE	MODEL_DISAGREEMENT_REVIEW			Both providers supplied different projected one-word candidates.
+0000003	140	concerns	NN2	NOUN	NN	NOUN	خدشات	LEXICAL_CANDIDATE	خدشات	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	خدشات	Both providers supplied the same Urdu-script projected one-word candidate.
+0000003	150	the	AT	DET			انگریزی	REVIEW_REQUIRED	دی	REVIEW_REQUIRED	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000003	170	confirmed	VVN	VERB	VBI	VERB	تصدیق شدہ	GRAMMAR_DEPENDENT_REVIEW	تصدیق شدہ	GRAMMAR_DEPENDENT_REVIEW	MULTIWORD_LEXICAL_EXPRESSION_REVIEW			Urdu-script multiword expression retained for the separate dictionary section.
+0000003	180	on	II	ADP	PSP	ADP	پر	GRAMMAR_DEPENDENT_REVIEW	پر	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000003	190	Tuesday	NPD1	PROPN	NNP	PROPN	منگل	LEXICAL_CANDIDATE	منگل	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	منگل	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	010	The	AT	DET			ان	REVIEW_REQUIRED	دی۔	REVIEW_REQUIRED	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	020	AI	NN1	NOUN	NN	NOUN	AI	LATIN_OR_UNTRANSLATED_OUTPUT	اے آئی	GRAMMAR_DEPENDENT_REVIEW	MULTIWORD_LEXICAL_EXPRESSION_REVIEW			Urdu-script multiword expression retained for the separate dictionary section.
+0000007	030	system	NN1	NOUN	NN	NOUN	نظام	LEXICAL_CANDIDATE	نظام	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	نظام	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	040	which	DDQ	DET			جس میں	REVIEW_REQUIRED	جو	REVIEW_REQUIRED	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	050	performs	VVZ	VERB	VBI	VERB	انجام دیتا ہے	GRAMMAR_DEPENDENT_REVIEW	انجام دیتا ہے	GRAMMAR_DEPENDENT_REVIEW	MULTIWORD_LEXICAL_EXPRESSION_REVIEW			Urdu-script multiword expression retained for the separate dictionary section.
+0000007	060	tasks	NN2	NOUN	NN	NOUN	کام	LEXICAL_CANDIDATE	کام	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	کام	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	070	like	II	ADP	PSP	ADP	جیسے	GRAMMAR_DEPENDENT_REVIEW	جیسے	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	080	browsing	VVG	VERB	VBI	VERB	براؤزنگ	LEXICAL_CANDIDATE	براؤزنگ	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	براؤزنگ	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	090	the	AT	DET			انگریزی	REVIEW_REQUIRED	دی	REVIEW_REQUIRED	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	100	web	NN1	NOUN	NN	NOUN	ویب	LEXICAL_CANDIDATE	ویب	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	ویب	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	110	and	CC	CONJ	CC	CONJ	اور	GRAMMAR_DEPENDENT_REVIEW	اور	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	120	using	VVG	VERB	VBI	VERB	استعمال کرتے ہوئے	GRAMMAR_DEPENDENT_REVIEW	استعمال کرنا	GRAMMAR_DEPENDENT_REVIEW	MULTIWORD_LEXICAL_EXPRESSION_REVIEW			Urdu-script multiword expression retained for the separate dictionary section.
+0000007	140	by	II	ADP	PSP	ADP	کے ذریعے	GRAMMAR_DEPENDENT_REVIEW	کے ذریعے	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	150	itself	PPX1	PRON	PRP	PRON	خود	GRAMMAR_DEPENDENT_REVIEW	خود	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	160	did	VDD	OTHER			کیا	REVIEW_REQUIRED	کیا	REVIEW_REQUIRED	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	161	n't	XX	PART	PRT	PART	نہیں	GRAMMAR_DEPENDENT_REVIEW	نہیں	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	170	quite	RR@	ADV	RB	ADV	بہت	LEXICAL_CANDIDATE	کافی	LEXICAL_CANDIDATE	MODEL_DISAGREEMENT_REVIEW			Both providers supplied different projected one-word candidates.
+0000007	180	meet	VVI	VERB	VBI	VERB	ملنا	LEXICAL_CANDIDATE	ملاقات	LEXICAL_CANDIDATE	MODEL_DISAGREEMENT_REVIEW			Both providers supplied different projected one-word candidates.
+0000007	190	the	AT	DET			انگریزی	REVIEW_REQUIRED	دی	REVIEW_REQUIRED	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	200	bar	NN1	NOUN	NN	NOUN	بار	LEXICAL_CANDIDATE	بار	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	بار	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	210	of	IO	ADP	PSP	ADP	کے	GRAMMAR_DEPENDENT_REVIEW	سے	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	220	the	AT	DET			انگریزی	REVIEW_REQUIRED	دی	REVIEW_REQUIRED	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	230	company	NN1	NOUN	NN	NOUN	کمپنی	LEXICAL_CANDIDATE	کمپنی	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	کمپنی	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	240	standards	NN2	NOUN	NN	NOUN	معیارات	LEXICAL_CANDIDATE	معیارات	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	معیارات	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	250	Saachi	NP1	PROPN	NNP	PROPN	ساچی	LEXICAL_CANDIDATE	ساچی	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	ساچی	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	260	Jain	NP1	PROPN	NNP	PROPN	جین	LEXICAL_CANDIDATE	جین	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	جین	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	270	head	NN1	NOUN	NN	NOUN	سر	LEXICAL_CANDIDATE	سر	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	سر	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	280	of	IO	ADP	PSP	ADP	کے	GRAMMAR_DEPENDENT_REVIEW	سے	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	290	safety	NN1	NOUN	NN	NOUN	حفاظت	LEXICAL_CANDIDATE	تحفظ	LEXICAL_CANDIDATE	MODEL_DISAGREEMENT_REVIEW			Both providers supplied different projected one-word candidates.
+0000007	300	systems	NN2	NOUN	NN	NOUN	نظام	LEXICAL_CANDIDATE	نظام	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	نظام	Both providers supplied the same Urdu-script projected one-word candidate.
+0000007	310	at	II	ADP	PSP	ADP	میں	GRAMMAR_DEPENDENT_REVIEW	میں	GRAMMAR_DEPENDENT_REVIEW	GRAMMAR_OR_UNSAFE_CATEGORY_REVIEW			Outside the content-category projected lexical output.
+0000007	330	said	VVD	VERB	VBI	VERB	کہا	LEXICAL_CANDIDATE	کہا	LEXICAL_CANDIDATE	AGREED_SINGLE_WORD_CANDIDATE	BOTH	کہا	Both providers supplied the same Urdu-script projected one-word candidate.

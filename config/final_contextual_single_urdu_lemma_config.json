@@ -1,0 +1,91 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v1",
+  "source_audit": "data/experiments/phase61_english_context_simalign_pos_audit.tsv",
+  "review_tsv": "C:/Users/LENOVO/Downloads/final_single_lemma_translation_intent_review (1).tsv",
+  "decision_report": "outputs/reports/final_single_urdu_lemma_pipeline_decision.md",
+  "outputs": {
+    "audit": "data/experiments/final_contextual_single_urdu_lemma_audit.tsv",
+    "review_queue": "data/experiments/final_contextual_single_urdu_lemma_review_queue.tsv",
+    "strict_lexicon": "outputs/final_contextual_single_urdu_lemma_lexicon.tsv",
+    "mwe_resource": "outputs/final_contextual_urdu_mwe_resource.tsv",
+    "html_report": "outputs/reports/final_contextual_single_urdu_lemma_report.html",
+    "run_manifest": "data/experiments/final_contextual_single_urdu_lemma_run_manifest.json"
+  },
+  "previous_single_lemma_expected_source_ids": [
+    "0000007:260", "0000003:060", "0000003:130", "0000003:190",
+    "0000007:030", "0000007:060", "0000007:290", "0000007:300",
+    "0000007:330", "0000003:030", "0000007:110", "0000007:150",
+    "0000007:161"
+  ],
+  "previous_possible_mwe_source_ids": [
+    "0000003:020", "0000007:080", "0000007:210", "0000007:280"
+  ],
+  "nllb": {
+    "enabled": true,
+    "model_name": "facebook/nllb-200-distilled-600M",
+    "local_model_path": ".hf_models/facebook/nllb-200-distilled-600M",
+    "local_files_only": true,
+    "source_language": "eng_Latn",
+    "target_language": "urd_Arab",
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 128
+  },
+  "simalign": {
+    "enabled": true,
+    "provider": "SimAlign",
+    "package_version": "0.4",
+    "model_id": "bert-base-multilingual-cased",
+    "canonical_model_id": "google-bert/bert-base-multilingual-cased",
+    "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+    "model": "bert",
+    "token_type": "bpe",
+    "matching_methods": "mai",
+    "selected_method": "mwmf",
+    "device": "cpu",
+    "layer": 8,
+    "local_files_only": true
+  },
+  "udpipe": {
+    "enabled": true,
+    "provider": "Official UFAL/LINDAT UDPipe 2 hosted REST service",
+    "evidence_type": "OFFICIAL_UDPIPE2_HOSTED_CONTEXTUAL_POS_LEMMA_EVIDENCE",
+    "service_base_url": "https://lindat.mff.cuni.cz/services/udpipe/api",
+    "models_endpoint": "https://lindat.mff.cuni.cz/services/udpipe/api/models",
+    "process_endpoint": "https://lindat.mff.cuni.cz/services/udpipe/api/process",
+    "model_id": "urdu-udtb-ud-2.17-251125",
+    "model_license": "CC-BY-NC-SA-4.0",
+    "hosted_service_only": true,
+    "timeout_seconds": 300,
+    "smoke_sentence": "یہ ماڈل مفید ہے۔"
+  },
+  "contexts": {
+    "0000007:240": {"provider":"Tatoeba","id":"11455373","url":"https://tatoeba.org/en/sentences/show/11455373","license":"CC BY 2.0 FR","owner":"sundown","sentence":"The quality of higher education must meet international standards.","usage_match_reason":"The plural noun standards denotes accepted quality or institutional benchmarks, exactly as approved."},
+    "0000007:260": {"provider":"Tatoeba","id":"13712927","url":"https://tatoeba.org/en/sentences/show/13712927","license":"CC BY 2.0 FR","owner":"rul","sentence":"I'd love to study Hindu and Jain and Buddhist texts, but I lack the language skills.","usage_match_reason":"Jain is used as the proper name of a religious tradition."},
+    "0000003:040": {"provider":"Tatoeba","id":"2270525","url":"https://tatoeba.org/en/sentences/show/2270525","license":"CC BY 2.0 FR","owner":"CK","sentence":"Don't release that prisoner.","usage_match_reason":"Release means letting a prisoner go free, exactly as approved."},
+    "0000003:060": {"provider":"Tatoeba","id":"13952172","url":"https://tatoeba.org/en/sentences/show/13952172","license":"CC BY 2.0 FR","owner":"EugeneGS","sentence":"You are new.","usage_match_reason":"New is used adjectivally."},
+    "0000003:080": {"provider":"Tatoeba","id":"12325826","url":"https://tatoeba.org/en/sentences/show/12325826","license":"CC0 1.0","owner":"Cangarejo","sentence":"Tierney says researchers expected their findings to confirm the computer model predictions.","usage_match_reason":"Model explicitly denotes a computer model, exactly as approved."},
+    "0000003:100": {"provider":"Astra","id":"about","url":"https://astra.com/about","license":"Website terms; short factual sentence retained for research provenance","owner":"Astra","sentence":"Astra is headquartered in Alameda, California.","usage_match_reason":"Astra is the organization name, exactly as approved."},
+    "0000003:130": {"provider":"Tatoeba","id":"8249289","url":"https://tatoeba.org/en/sentences/show/8249289","license":"CC BY 2.0 FR","owner":"Hybrid","sentence":"Safety is important.","usage_match_reason":"Safety is an abstract common noun."},
+    "0000003:140": {"provider":"World Health Organization","id":"80934","url":"https://www.who.int/publications/b/80934","license":"CC BY-NC-SA 3.0 IGO","owner":"World Health Organization","sentence":"Five goals have been set to address the most pressing safety concerns for this age group.","usage_match_reason":"Concerns explicitly means worries about safety, exactly as approved."},
+    "0000003:190": {"provider":"Tatoeba","id":"12727635","url":"https://tatoeba.org/en/sentences/show/12727635","license":"CC BY 2.0 FR","owner":"Adelpa","sentence":"Is today Tuesday?","usage_match_reason":"Tuesday is used as the proper name of a weekday."},
+    "0000007:030": {"provider":"Tatoeba","id":"10258644","url":"https://tatoeba.org/en/sentences/show/10258644","license":"CC BY 2.0 FR","owner":"LimeGreenTeknii","sentence":"This system works.","usage_match_reason":"System is used as a common noun."},
+    "0000007:060": {"provider":"Tatoeba","id":"10834250","url":"https://tatoeba.org/en/sentences/show/10834250","license":"CC BY 2.0 FR","owner":"Amastan","sentence":"Complete your tasks.","usage_match_reason":"Tasks is used as a plural common noun."},
+    "0000007:100": {"provider":"Tatoeba","id":"12266489","url":"https://tatoeba.org/en/sentences/show/12266489","license":"CC BY 2.0 FR","owner":"menaud","sentence":"Sami surfed the web.","usage_match_reason":"Web explicitly denotes the internet, exactly as approved."},
+    "0000007:170": {"provider":"Tatoeba","id":"13893303","url":"https://tatoeba.org/en/sentences/show/13893303","license":"CC BY 2.0 FR","owner":"rul","sentence":"That's quite good.","usage_match_reason":"Quite modifies good with the approved fairly/considerably-good reading."},
+    "0000007:180": {"provider":"Tatoeba","id":"8207684","url":"https://tatoeba.org/en/sentences/show/8207684","license":"CC BY 2.0 FR","owner":"josivangoncalves","sentence":"I will meet a friend.","usage_match_reason":"Meet denotes encountering a friend in person, exactly as approved."},
+    "0000007:200": {"provider":"Tatoeba","id":"11914159","url":"https://tatoeba.org/en/sentences/show/11914159","license":"CC BY 2.0 FR","owner":"zogwarg","sentence":"They were hanging on to the metal bar.","usage_match_reason":"Bar explicitly denotes a metal rod, exactly as approved."},
+    "0000007:230": {"provider":"Tatoeba","id":"23541","url":"https://tatoeba.org/en/sentences/show/23541","license":"CC BY 2.0 FR","owner":"CK","sentence":"We do business with that company.","usage_match_reason":"Company denotes a commercial organization, exactly as approved."},
+    "0000007:250": {"provider":"IMDb","id":"nm9233259","url":"https://www.imdb.com/name/nm9233259/","license":"Website terms; short factual sentence retained for research provenance","owner":"IMDb","sentence":"Saachi Bindra is an Indian actress.","usage_match_reason":"Saachi is a person's given name, exactly as approved."},
+    "0000007:270": {"provider":"Tatoeba","id":"12422389","url":"https://tatoeba.org/en/sentences/show/12422389","license":"CC BY 2.0 FR","owner":"ddnktr","sentence":"Hold his head.","usage_match_reason":"Head denotes the body part, exactly as approved."},
+    "0000007:290": {"provider":"Tatoeba","id":"8913212","url":"https://tatoeba.org/en/sentences/show/8913212","license":"CC BY 2.0 FR","owner":"CK","sentence":"Safety is paramount.","usage_match_reason":"Safety is an abstract common noun."},
+    "0000007:300": {"provider":"Tatoeba","id":"10904941","url":"https://tatoeba.org/en/sentences/show/10904941","license":"CC BY 2.0 FR","owner":"CM","sentence":"All systems are online.","usage_match_reason":"Systems is used as a plural common noun."},
+    "0000007:330": {"provider":"Tatoeba","id":"9638219","url":"https://tatoeba.org/en/sentences/show/9638219","license":"CC BY 2.0 FR","owner":"hakimdif","sentence":"They said.","usage_match_reason":"Said is used as a past-tense verb."},
+    "0000003:030": {"provider":"Tatoeba","id":"13787327","url":"https://tatoeba.org/en/sentences/show/13787327","license":"CC BY 2.0 FR","owner":"Just_Balls","sentence":"Not suitable.","usage_match_reason":"Not is the negative particle represented by C7 XX."},
+    "0000003:180": {"provider":"Tatoeba","id":"13718454","url":"https://tatoeba.org/en/sentences/show/13718454","license":"CC BY 2.0 FR","owner":"Th0th","sentence":"What is on the table?","usage_match_reason":"On expresses physical position relative to a table, exactly as approved."},
+    "0000007:110": {"provider":"Tatoeba","id":"12802147","url":"https://tatoeba.org/en/sentences/show/12802147","license":"CC BY 2.0 FR","owner":"menaud","sentence":"And after?","usage_match_reason":"And is used as a coordinating conjunction."},
+    "0000007:150": {"provider":"Tatoeba","id":"13399785","url":"https://tatoeba.org/en/sentences/show/13399785","license":"CC BY 2.0 FR","owner":"carlosalberto","sentence":"Evil destroys itself.","usage_match_reason":"Itself is used as a reflexive pronoun."},
+    "0000007:161": {"provider":"Tatoeba","id":"14038211","url":"https://tatoeba.org/en/sentences/show/14038211","license":"CC BY 2.0 FR","owner":"araneo","sentence":"She isn't honest.","usage_match_reason":"The contraction token n't is the negative particle represented by C7 XX."},
+    "0000007:310": {"provider":"Tatoeba","id":"13319802","url":"https://tatoeba.org/en/sentences/show/13319802","license":"CC BY 2.0 FR","owner":"frasersanders","sentence":"I was at the station.","usage_match_reason":"At expresses location at a station, exactly as approved."}
+  }
+}

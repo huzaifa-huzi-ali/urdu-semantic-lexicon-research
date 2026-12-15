@@ -1,0 +1,40 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_all48_v1",
+  "description": "Versioned expansion of the existing final contextual engine to the 15 original source records outside the completed 33-record run.",
+  "original_english_source": "data/raw/english_semantic_lexicon.txt",
+  "prior_33_audit": "data/experiments/final_contextual_single_urdu_lemma_v2_2_audit.tsv",
+  "prior_33_lexicon": "outputs/final_contextual_single_urdu_lemma_lexicon_v2_2.tsv",
+  "prior_33_mwe_resource": "outputs/final_contextual_urdu_mwe_resource_v2_2.tsv",
+  "base_config": "config/final_contextual_single_urdu_lemma_config.json",
+  "correction_config": "config/final_contextual_single_urdu_lemma_config_v2.json",
+  "outputs": {
+    "expansion_audit": "data/experiments/final_contextual_single_urdu_lemma_remaining15_audit.tsv",
+    "all48_audit": "data/experiments/final_contextual_single_urdu_lemma_all48_audit.tsv",
+    "review_queue": "data/experiments/final_contextual_single_urdu_lemma_all48_review_queue.tsv",
+    "strict_lexicon": "outputs/final_contextual_single_urdu_lemma_lexicon_all48.tsv",
+    "mwe_resource": "outputs/final_contextual_urdu_mwe_resource_all48.tsv",
+    "zero_realisation_resource": "outputs/final_contextual_urdu_zero_realisation_function_words_all48.tsv",
+    "run_manifest": "data/experiments/final_contextual_single_urdu_lemma_all48_manifest.json",
+    "html_report": "outputs/reports/final_contextual_single_urdu_lemma_report_v2_1.html"
+  },
+  "c7_broad_pos_extension": {
+    "VDD": "VERB"
+  },
+  "contexts": {
+    "0000003:050": {"provider":"Tatoeba","id":"48220","url":"https://tatoeba.org/en/sentences/show/48220","license":"CC BY 2.0 FR","owner":"patgfisher","sentence":"The dog wagged its tail.","usage_match_reason":"Its is used once as a possessive pronoun/determiner modifying tail; the local English tagger returns PRP$ (broad PRON)."},
+    "0000003:070": {"provider":"Tatoeba","id":"13582739","url":"https://tatoeba.org/en/sentences/show/13582739","license":"CC BY 2.0 FR","owner":"carlosalberto","sentence":"AI can make mistakes.","usage_match_reason":"AI denotes artificial intelligence as a common-noun concept; the local English tagger returns NN (broad NOUN)."},
+    "0000003:120": {"provider":"Tatoeba","id":"12886033","url":"https://tatoeba.org/en/sentences/show/12886033","license":"CC BY 2.0 FR","owner":"Josephlingo","sentence":"The chameleon died due to hunger.","usage_match_reason":"To is the second element of the complex causal preposition due to; the local English tagger returns TO (broad ADP)."},
+    "0000003:150": {"provider":"Tatoeba","id":"2549627","url":"https://tatoeba.org/en/sentences/show/2549627","license":"CC BY 2.0 FR","owner":"CK","sentence":"The cat meowed.","usage_match_reason":"The occurs once as the definite determiner; the local English tagger returns DT (broad DET)."},
+    "0000003:170": {"provider":"Tatoeba","id":"12949638","url":"https://tatoeba.org/en/sentences/show/12949638","license":"CC BY 2.0 FR","owner":"Conjuice","sentence":"He confirmed the theory.","usage_match_reason":"Confirmed is a finite past verb denoting establishment of a proposition; the local English tagger returns VBD (broad VERB)."},
+    "0000007:010": {"provider":"Tatoeba","id":"39118","url":"https://tatoeba.org/en/sentences/show/39118","license":"CC BY 2.0 FR","owner":"CK","sentence":"The door opened.","usage_match_reason":"The occurs once as the definite determiner; the local English tagger returns DT (broad DET)."},
+    "0000007:020": {"provider":"Tatoeba","id":"13582739","url":"https://tatoeba.org/en/sentences/show/13582739","license":"CC BY 2.0 FR","owner":"carlosalberto","sentence":"AI can make mistakes.","usage_match_reason":"AI denotes artificial intelligence as a common-noun concept; the local English tagger returns NN (broad NOUN)."},
+    "0000007:040": {"provider":"Tatoeba","id":"13073483","url":"https://tatoeba.org/en/sentences/show/13073483","license":"CC BY 2.0 FR","owner":"rul","sentence":"Which eye hurts?","usage_match_reason":"Which occurs once as an interrogative determiner; the local English tagger returns WDT (broad DET)."},
+    "0000007:050": {"provider":"Tatoeba","id":"8946738","url":"https://tatoeba.org/en/sentences/show/8946738","license":"CC BY 2.0 FR","owner":"sundown","sentence":"The magician performs a few card tricks.","usage_match_reason":"Performs denotes carrying out a performance; the local English tagger returns VBZ (broad VERB)."},
+    "0000007:090": {"provider":"Tatoeba","id":"8586159","url":"https://tatoeba.org/en/sentences/show/8586159","license":"CC BY 2.0 FR","owner":"CK","sentence":"All the children laughed at me.","usage_match_reason":"The occurs once as the definite determiner; the local English tagger returns DT (broad DET)."},
+    "0000007:120": {"provider":"Tatoeba","id":"9815588","url":"https://tatoeba.org/en/sentences/show/9815588","license":"CC BY 2.0 FR","owner":"shekitten","sentence":"I'm using it.","usage_match_reason":"Using is the progressive lexical verb; the local English tagger returns VBG (broad VERB)."},
+    "0000007:140": {"provider":"Tatoeba","id":"1027319","url":"https://tatoeba.org/en/sentences/show/1027319","license":"CC BY 2.0 FR","owner":"CK","sentence":"The letter was written by Tom.","usage_match_reason":"By introduces the passive agent Tom; the local English tagger returns IN (broad ADP)."},
+    "0000007:160": {"provider":"Tatoeba","id":"14067538","url":"https://tatoeba.org/en/sentences/show/14067538","license":"CC BY 2.0 FR","owner":"Myrano_","sentence":"They did somersaults.","usage_match_reason":"Did is the finite lexical verb do in a performance/action sense; C7 VDD is mapped to broad VERB and the local English tagger returns VBD (broad VERB)."},
+    "0000007:190": {"provider":"Tatoeba","id":"11093959","url":"https://tatoeba.org/en/sentences/show/11093959","license":"CC BY 2.0 FR","owner":"sundown","sentence":"The weather changed overnight.","usage_match_reason":"The occurs once as the definite determiner; the local English tagger returns DT (broad DET)."},
+    "0000007:220": {"provider":"Tatoeba","id":"10620695","url":"https://tatoeba.org/en/sentences/show/10620695","license":"CC BY 2.0 FR","owner":"belvis","sentence":"The sun shines.","usage_match_reason":"The occurs once as the definite determiner; the local English tagger returns DT (broad DET)."}
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "schema": "final_contextual_single_urdu_lemma_v1",
+  "run_timestamp_utc": "2026-10-15T03:21:18Z",
+  "source_count": 33,
+  "review_tsv": "C:\\Users\\LENOVO\\Downloads\\final_single_lemma_translation_intent_review (1).tsv",
+  "review_tsv_sha256": "ca0e1e3c4fdc28d1c60b6a958577140b027f4f6e5b9b603de94f12be7949d796",
+  "status_counts": {
+    "CONTEXTUAL_UDPIPE_POS_MISMATCH": 2,
+    "CONTEXTUAL_UDPIPE_POS_SUPPORTED_PROJECTED_ENGLISH_USAS_LABELS": 22,
+    "CONTEXTUAL_URDU_MWE_REVIEW": 1,
+    "PRECLASSIFIED_POSSIBLE_URDU_MWE": 4,
+    "REVIEWER_MARKED_URDU_MWE": 2,
+    "SIMALIGN_UNAVAILABLE_OR_AMBIGUOUS": 1,
+    "UDPIPE_TARGET_NOT_ALIGNED": 1
+  },
+  "supported_count": 22,
+  "review_queue_count": 11,
+  "mwe_count": 7,
+  "hmm_used_as_final_authority": false,
+  "qwen_used": false,
+  "inference_location": "OFFICIAL_UFAL_LINDAT_HOSTED_SERVICE",
+  "evidence_type": "OFFICIAL_UDPIPE2_HOSTED_CONTEXTUAL_POS_LEMMA_EVIDENCE",
+  "hosted_service_verification": {
+    "inventory": {
+      "endpoint_url": "https://lindat.mff.cuni.cz/services/udpipe/api/models",
+      "queried_at_utc": "2026-10-15T03:16:25Z",
+      "requested_model_id": "urdu-udtb-ud-2.17-251125",
+      "model_available": true,
+      "model_capabilities": [
+        "tokenizer",
+        "tagger",
+        "parser"
+      ],
+      "inventory_model_count": 961
+    },
+    "smoke_test": {
+      "sentence": "یہ ماڈل مفید ہے۔",
+      "endpoint_url": "https://lindat.mff.cuni.cz/services/udpipe/api/process",
+      "request_timestamp_utc": "2026-10-15T03:16:27Z",
+      "requested_model_id": "urdu-udtb-ud-2.17-251125",
+      "returned_model_id": "urdu-udtb-ud-2.17-251125",
+      "service_result": "SUCCESS",
+      "raw_response": {
+        "model": "urdu-udtb-ud-2.17-251125",
+        "acknowledgements": [
+          "http://ufal.mff.cuni.cz/udpipe/2#udpipe2_acknowledgements",
+          "https://ufal.mff.cuni.cz/udpipe/2/models#universal_dependencies_217_models"
+        ],
+        "result": "# generator = UDPipe 2, https://lindat.mff.cuni.cz/services/udpipe\n# udpipe_model = urdu-udtb-ud-2.17-251125\n# udpipe_model_licence = CC BY-NC-SA\n# newdoc\n# newpar\n# sent_id = 1\n# text = یہ ماڈل مفید ہے۔\n1\tیہ\tیہ\tDET\tDEM\tCase=Nom|Number=Sing|Person=3|PronType=Dem\t_\t_\t_\t_\n2\tماڈل\tماڈل\tNOUN\tNN\tCase=Nom|Gender=Masc|Number=Sing|Person=3\t_\t_\t_\t_\n3\tمفید\tمفید\tADJ\tJJ\t_\t_\t_\t_\t_\n4\tہے\tہے\tAUX\tVM\tMood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act\t_\t_\t_\tSpaceAfter=No\n5\t۔\t۔\tPUNCT\tSYM\t_\t_\t_\t_\tSpaceAfter=No\n\n"
+      },
+      "parsed_tokens": [
+        {
+          "index": 0,
+          "id": "1",
+          "form": "یہ",
+          "lemma": "یہ",
+          "upos": "DET",
+          "xpos": "DEM",
+          "feats": "Case=Nom|Number=Sing|Person=3|PronType=Dem",
+          "head": "_",
+          "deprel": "_",
+          "deps": "_",
+          "misc": "_"
+        },
+        {
+          "index": 1,
+          "id": "2",
+          "form": "ماڈل",
+          "lemma": "ماڈل",
+          "upos": "NOUN",
+          "xpos": "NN",
+          "feats": "Case=Nom|Gender=Masc|Number=Sing|Person=3",
+          "head": "_",
+          "deprel": "_",
+          "deps": "_",
+          "misc": "_"
+        },
+        {
+          "index": 2,
+          "id": "3",
+          "form": "مفید",
+          "lemma": "مفید",
+          "upos": "ADJ",
+          "xpos": "JJ",
+          "feats": "_",
+          "head": "_",
+          "deprel": "_",
+          "deps": "_",
+          "misc": "_"
+        },
+        {
+          "index": 3,
+          "id": "4",
+          "form": "ہے",
+          "lemma": "ہے",
+          "upos": "AUX",
+          "xpos": "VM",
+          "feats": "Mood=Ind|Number=Sing|Person=3|Tense=Pres|VerbForm=Fin|Voice=Act",
+          "head": "_",
+          "deprel": "_",
+          "deps": "_",
+          "misc": "SpaceAfter=No"
+        },
+        {
+          "index": 4,
+          "id": "5",
+          "form": "۔",
+          "lemma": "۔",
+          "upos": "PUNCT",
+          "xpos": "SYM",
+          "feats": "_",
+          "head": "_",
+          "deprel": "_",
+          "deps": "_",
+          "misc": "SpaceAfter=No"
+        }
+      ]
+    }
+  },
+  "udpipe": {
+    "enabled": true,
+    "provider": "Official UFAL/LINDAT UDPipe 2 hosted REST service",
+    "evidence_type": "OFFICIAL_UDPIPE2_HOSTED_CONTEXTUAL_POS_LEMMA_EVIDENCE",
+    "service_base_url": "https://lindat.mff.cuni.cz/services/udpipe/api",
+    "models_endpoint": "https://lindat.mff.cuni.cz/services/udpipe/api/models",
+    "process_endpoint": "https://lindat.mff.cuni.cz/services/udpipe/api/process",
+    "model_id": "urdu-udtb-ud-2.17-251125",
+    "model_license": "CC-BY-NC-SA-4.0",
+    "hosted_service_only": true,
+    "timeout_seconds": 300,
+    "smoke_sentence": "یہ ماڈل مفید ہے۔"
+  },
+  "nllb": {
+    "enabled": true,
+    "model_name": "facebook/nllb-200-distilled-600M",
+    "local_model_path": ".hf_models/facebook/nllb-200-distilled-600M",
+    "local_files_only": true,
+    "source_language": "eng_Latn",
+    "target_language": "urd_Arab",
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 128
+  },
+  "simalign": {
+    "enabled": true,
+    "provider": "SimAlign",
+    "package_version": "0.4",
+    "model_id": "bert-base-multilingual-cased",
+    "canonical_model_id": "google-bert/bert-base-multilingual-cased",
+    "revision": "3f076fdb1ab68d5b2880cb87a0886f315b8146f8",
+    "model": "bert",
+    "token_type": "bpe",
+    "matching_methods": "mai",
+    "selected_method": "mwmf",
+    "device": "cpu",
+    "layer": 8,
+    "local_files_only": true
+  }
+}

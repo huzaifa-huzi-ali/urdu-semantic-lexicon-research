@@ -1,0 +1,54 @@
+{
+  "schema": "phase6_tatoeba_pos_context_v1",
+  "phase54_audit_path": "data/experiments/phase54_unified_pos_evidence_audit.tsv",
+  "phase55_audit_path": "data/experiments/phase55_reviewed_pos_resolution_audit.tsv",
+  "expected_candidate_count": 33,
+  "english_pos_tagger": {
+    "provider": "NLTK",
+    "version": "3.10.3",
+    "tagger_model": "averaged_perceptron_tagger_eng",
+    "tagset": "Penn Treebank",
+    "nltk_data_path": ".nltk_data",
+    "tokenizer": "TreebankWordTokenizer",
+    "download_policy": "only this English POS resource was installed; no corpus or translation model downloaded"
+  },
+  "tatoeba": {
+    "api_base": "https://api.tatoeba.org/v1/sentences",
+    "results_per_candidate": 30,
+    "timeout_seconds": 30,
+    "request_delay_seconds": 0.1,
+    "english_language": "eng",
+    "urdu_language": "urd",
+    "require_direct_translation": true,
+    "official_api_only": true
+  },
+  "nllb": {
+    "model_name": "facebook/nllb-200-distilled-600M",
+    "local_model_path": ".hf_models/facebook/nllb-200-distilled-600M",
+    "local_files_only": true,
+    "source_language": "eng_Latn",
+    "target_language": "urd_Arab",
+    "do_sample": false,
+    "num_beams": 1,
+    "max_new_tokens": 128
+  },
+  "hmm": {
+    "provider_name": "peermohtaram_urdu_pos_tagger",
+    "training_data_path": "tools/Urdu-POS-Tagger/Training_data.txt",
+    "tagset_source": "Training_data.txt observed inventory",
+    "load_once_per_run": true
+  },
+  "alignment": {
+    "provider": "exact_candidate_surface_scan",
+    "external_word_aligner": false,
+    "acceptance_note": "Surface-exact candidate occurrence only; non-unique or absent spans are review. No semantic-sense filtering or inferred alignment."
+  },
+  "outputs": {
+    "selected_pairs_path": "data/external/tatoeba_phase6/selected_pairs.tsv",
+    "retrieval_manifest_path": "data/external/tatoeba_phase6/retrieval_manifest.json",
+    "audit_path": "data/experiments/phase6_tatoeba_pos_context_audit.tsv",
+    "review_queue_path": "data/experiments/phase6_tatoeba_pos_context_review_queue.tsv",
+    "report_path": "outputs/reports/phase6_tatoeba_pos_context_report.md",
+    "documentation_page_path": "outputs/phase_documentation/phase_06.html"
+  }
+}

@@ -1,0 +1,3 @@
+source_id	document_id	token_id	english_lemma	english_c7_pos	english_broad_pos	english_usas_tags	review_decision	approved_intended_english_usage	mwe_basis	contextual_urdu_mwe	udpipe_token_level_analysis	status	notes	expected_urdu_mwe
+0000007:070	0000007	070	like	II	ADP	Z5	MARK_AS_URDU_MWE	similar to her	REVIEWER_MARKED_URDU_MWE			REVIEWER_MARKED_URDU_MWE	Approved comparative phrase; excluded from strict single-token lemma output.	کی طرح
+0000003:110	0000003	110	due	II21	ADP	A2.2[i1.2.1	MARK_AS_URDU_MWE	due to bad weather, expressing cause	REVIEWER_MARKED_URDU_MWE			REVIEWER_MARKED_URDU_MWE	Approved causal phrase; excluded from strict single-token lemma output.	کی وجہ سے

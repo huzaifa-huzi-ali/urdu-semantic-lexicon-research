@@ -1,0 +1,6 @@
+# Local NLLB translation baseline (model files remain in .hf_models/).
+transformers>=5.0,<6
+torch>=2.9
+sentencepiece>=0.2
+# Test runner.
+pytest>=8,<10
